@@ -1,0 +1,41 @@
+{
+  "wine": {
+    "version": "10.0",
+    "upstreamSourceSha256": "c5e0b3f5f7efafb30e9cd4d9c624b85c583171d33549d933cd3402f341ac3601",
+    "preparedSourceManifestSha256": "cc1d542c642942cc693e4ab6d91a2c4d5b1495a1eee335dbd00decf91e560054",
+    "preparedSource": "Existing Termux-patched Wine 10.0 source tree on the designated builder; full tree manifest is embedded in the Wine archive",
+    "unixCompiler": "GCC 7.5.0 / Ubuntu 18.04",
+    "peCompiler": "xPack MinGW-w64 GCC 12.4.0",
+    "configureVulkanSoname": "libvulkan.so.1",
+    "pePackaging": "Byte-preserved; never stripped"
+  },
+  "mesa": {
+    "repository": "https://github.com/lfdevs/mesa-for-android-container",
+    "tag": "mesa-27.0.0-devel-20261129-r1",
+    "commit": "406c855703729224ee9eb2cbe9334f687167f99d",
+    "sourceSha256": "00cf67dfb00b2b070322ab515eeef07b1cd1175dbad491304a6ecf1055ac9b61",
+    "version": "27.0.0-devel",
+    "target": "aarch64 / glibc / KGSL / X11",
+    "compiler": "aarch64-linux-gnu GCC 14.2.0 / isolated Debian 13",
+    "meson": "1.7.0",
+    "ninja": "1.12.1"
+  },
+  "recipes": {
+    "applicationRepository": "https://github.com/jiaxinchen-max/termux-app",
+    "path": "termux-ui/scripts/native-wine-vulkan",
+    "sha256": {
+      "README.md": "d5ba8be95794c64ed0329d5e9549fc962f797c95ec5759cac9f7b5e505977388",
+      "build-turnip.sh": "d8d06184fd85196ef09846442ef38b632088411e305100832b841fa30ff0a6b7",
+      "build-wine10.sh": "105294fdad05b5ddf871533c8cd8277b15683595ffbba4294642a4cf0c6fe6d6",
+      "d3d9-probe.c": "041506e31c01f65f7e96b59b22e91267f85f5b41c91b210343fae05fc4b77cc8",
+      "package-wine10.sh": "d8a59ed28d369c1c7adffde617b08898105fa4e820f6f49ed2e45e074c8fba65",
+      "rebind-prefix.py": "a7fd3ffff1587b0da89b8aabf1ed50cde89d8ac9ce750bd962baaa236c63b8bf",
+      "vulkan-probe.c": "1c39bc9df289e09f7b11ed6cee1efedeb300a24b80263508b3aee02fb4d38b73"
+    }
+  },
+  "prefix": {
+    "baseArchiveSha256": "65e106e34eaf34dacccba8308d2020aa27715df4a7c72542d68cc51ba6c0ab55",
+    "revision": 2,
+    "wineSourceComponentSha256": "428b30596f4e962bc172696924eeb8e989233276ea19f79ee49f104bbf507a0b"
+  }
+}
