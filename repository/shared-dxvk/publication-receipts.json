@@ -1,0 +1,420 @@
+[
+  {
+    "tag": "upstream-dxvk-v3.2.1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v3.2.1",
+    "verifiedAt": "2026-12-18T09:55:01.670282+00:00",
+    "assets": [
+      {
+        "name": "dxvk-3.2.1.tar.gz",
+        "size": 18671440,
+        "sha256": "18798917339c189a6b310f7f72a52fb85bbffc3b2c947b7934b5d271e522405c"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 914,
+        "sha256": "f07762e6fbc6453a064266c35cc8edd41846aa7a3d476af9ba9738f76f65cfed"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 84,
+        "sha256": "032cc15d577778e8a05d02f3962ad8046fe54e1ada6144fe50d4fc8d3dce0bdb"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-v3.1.1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v3.1.1",
+    "verifiedAt": "2026-12-18T09:55:19.567924+00:00",
+    "assets": [
+      {
+        "name": "dxvk-3.1.1.tar.gz",
+        "size": 18041512,
+        "sha256": "40565b4a724aadc4433fa4e010b4b23916d9b1f1baeee64e17186db94f54e608"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 914,
+        "sha256": "2af06eb114f6c3305ee4a4a5a46b8de5e4afd8172486d8ff1d8c9e6fa9f27bb2"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 84,
+        "sha256": "a0d075292f6f78f051a08c0176ac595190811ccc413e2ceeb6813f845db9c033"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-v3.0.2",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v3.0.2",
+    "verifiedAt": "2026-12-18T09:55:29.780890+00:00",
+    "assets": [
+      {
+        "name": "dxvk-3.0.2.tar.gz",
+        "size": 17999049,
+        "sha256": "9c538924110a7cdef871ca36dee218c0774124374ffdeb38af4b76be55bdf7c2"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 914,
+        "sha256": "e9167f4937d5dc39bab2e0886fc99d08632c8ae42395e4aa5cb44e1fceb94dc5"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 84,
+        "sha256": "0d38a4472d12996294dd55f394f4010066c0cad3275fcf0eada3a4f87f7d0365"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-v2.7.1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v2.7.1",
+    "verifiedAt": "2026-12-18T09:55:39.309401+00:00",
+    "assets": [
+      {
+        "name": "dxvk-2.7.1.tar.gz",
+        "size": 10310666,
+        "sha256": "d85ce7c79f57ecd765aaa1b9e7007cb875e6fde9f6d331df799bce73d513ce87"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 914,
+        "sha256": "6a6f389fd5da89aa308630c64b7a4369bb9f29e08917c655054c7b9308af0d59"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 84,
+        "sha256": "3e1c53a4c6c7c036350fd8cb7d98dc490f7b9bc536c03e61e9cb2b1e08fcbe21"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-v2.6.2",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v2.6.2",
+    "verifiedAt": "2026-12-18T09:55:50.492125+00:00",
+    "assets": [
+      {
+        "name": "dxvk-2.6.2.tar.gz",
+        "size": 10107492,
+        "sha256": "17761876556afd55736cb895d184f5a1c55d43350f1b1e3b129f8d28706d7992"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 914,
+        "sha256": "e2094253f83be32e2e54b26a1da3c6f126bf15c7a0a7d0e96eda749efe50b06e"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 84,
+        "sha256": "43530efb1006a851544c17507fa97305dc80c7e4852077f226534b71ddc5b9a2"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-v2.5.3",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v2.5.3",
+    "verifiedAt": "2026-12-18T09:56:05.172850+00:00",
+    "assets": [
+      {
+        "name": "dxvk-2.5.3.tar.gz",
+        "size": 9881540,
+        "sha256": "d8e6ef7d1168095165e1f8a98c7d5a4485b080467bb573d2a9ef3e3d79ea1eb8"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 914,
+        "sha256": "5ab568f5e90544dcb5d7c7182a5b7b45c6bcc9a559d631cfc635a65e11832edd"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 84,
+        "sha256": "203b850fc7f042bd0055cf11f682ad764684f5ebbe6c87199c66cf209c86131e"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-v2.4.1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v2.4.1",
+    "verifiedAt": "2026-12-18T09:56:14.924389+00:00",
+    "assets": [
+      {
+        "name": "dxvk-2.4.1.tar.gz",
+        "size": 9276868,
+        "sha256": "7b23db4e1386b5d9a3ec0d83daa8b06096b758639185c11a673373a5ae478d54"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 914,
+        "sha256": "7972b6b8a5bf1da255f2fc13d52826fec6f688d08111e33e38912d9fe43a7312"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 84,
+        "sha256": "8059d4f67e912064812f827909174cf7861fd1eba38ca4019de8fbccc733a8d9"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-v2.3.1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v2.3.1",
+    "verifiedAt": "2026-12-18T09:56:23.738527+00:00",
+    "assets": [
+      {
+        "name": "dxvk-2.3.1.tar.gz",
+        "size": 7993514,
+        "sha256": "c51416d873ced17a6a52d1fb288f887148e9ab7841f25233b6aae24853956d2c"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 914,
+        "sha256": "219303c64ae04be9b73c45f2aca0237a7245826957caaa5da532f484635fb2f4"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 84,
+        "sha256": "b18ab5bd6fc18b77edc5396106514a2aabc00ce395680a73a52fd2baa45996e1"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-v2.2",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v2.2",
+    "verifiedAt": "2026-12-18T09:56:33.258576+00:00",
+    "assets": [
+      {
+        "name": "dxvk-2.2.tar.gz",
+        "size": 7935306,
+        "sha256": "fcbede6da370d138f275ca05bc887f5a562f27cd8bd00f436706a7142cb51630"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 902,
+        "sha256": "f836cd9a00b04395ce56cad042bf6b81fe4f0951e889b52c4b90cc746a19ddff"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 82,
+        "sha256": "350ab7fad638d309da43df5057851857890de1049b56979965f740507fea9bc2"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-v2.1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v2.1",
+    "verifiedAt": "2026-12-18T09:56:43.311696+00:00",
+    "assets": [
+      {
+        "name": "dxvk-2.1.tar.gz",
+        "size": 7832410,
+        "sha256": "329940b0c01226459f073d91ff1276d4d9c1c4c017303afe06193eb064502cde"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 902,
+        "sha256": "b7dc00969261411ae9554202e5ffa8c18c01598a3407e14034bb9947811c22c6"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 82,
+        "sha256": "66a0d6b5f5fd936f28a3b6c60f37154cc84921532f9043a7567fa15e5eca9f1c"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-v2.0",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-v2.0",
+    "verifiedAt": "2026-12-18T09:56:56.683214+00:00",
+    "assets": [
+      {
+        "name": "dxvk-2.0.tar.gz",
+        "size": 7623654,
+        "sha256": "3852f8b4a0c23fd723c9ce06ba8c36d8f84d891755a5d00bec1cd7f609a62477"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 902,
+        "sha256": "8b0827e67bd23d8aefe641c8c2280c9c3964608724045fb993cec2b52478acf5"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 82,
+        "sha256": "ebed67fb46c623ad81e55b2e7ec3da55d136812676e8c9902dd3ea90795abd2e"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-gplasync-v3.1.1-1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-gplasync-v3.1.1-1",
+    "verifiedAt": "2026-12-18T09:57:11.855580+00:00",
+    "assets": [
+      {
+        "name": "dxvk-gplasync-v3.1.1-1.tar.gz",
+        "size": 18054024,
+        "sha256": "11b888a49e9f8724a950d19bfef2f5866f91f86a9fb1b31ce0160411271af115"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 1175,
+        "sha256": "31065e4afa5844dc8beaad53794c39efe59c4e817494a1da747457d5007e7cda"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 96,
+        "sha256": "54ad60b88e4c6237d948e4b710c780105e943a47d67c80f55b7f5e3e11e16283"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-gplasync-v3.0-1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-gplasync-v3.0-1",
+    "verifiedAt": "2026-12-18T09:57:21.313265+00:00",
+    "assets": [
+      {
+        "name": "dxvk-gplasync-v3.0-1.tar.gz",
+        "size": 17873192,
+        "sha256": "f3d13925baa8124a3b0a6b7cd46ff57e9204426beb42f243dcc17267f7c2c0dc"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 1165,
+        "sha256": "53678aef2f3851009664204150033baff977cc46b7adf950979397c385fcdb64"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 94,
+        "sha256": "b93be77071d0ee75ce0bfa3b0379f77b5703d1863212d6fb04334fe200c37cb8"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-gplasync-v2.7.1-1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-gplasync-v2.7.1-1",
+    "verifiedAt": "2026-12-18T09:57:31.930900+00:00",
+    "assets": [
+      {
+        "name": "dxvk-gplasync-v2.7.1-1.tar.gz",
+        "size": 10327207,
+        "sha256": "590050b88be7b156cf641abe762e1ad47ebbe828f7f0edb2970aa4716ee3af6d"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 1175,
+        "sha256": "69cde03152c2fb545a002c391dc4705f6a470e28034e2f4526742c09bfb5b830"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 96,
+        "sha256": "e9b3758a7ffc4c823431d34e5f39c8473494c92f10c9c8ad834b2d11992506fd"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-gplasync-v2.6.2-1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-gplasync-v2.6.2-1",
+    "verifiedAt": "2026-12-18T09:57:46.073003+00:00",
+    "assets": [
+      {
+        "name": "dxvk-gplasync-v2.6.2-1.tar.gz",
+        "size": 10125029,
+        "sha256": "c645d3f2550ff66d0a51ba27a535aaa7351fd087feb7b298e7283cb2a3ee173b"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 1175,
+        "sha256": "ea590a0d1109ecc8dbdd74eaaa858f6d982b745a3753a1cb99515b0e1c2e1eec"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 96,
+        "sha256": "b21870e92b9ac14039340b026528bf5ae226f1b534e3567f83dbb38ca30587d5"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-gplasync-v2.5.3-1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-gplasync-v2.5.3-1",
+    "verifiedAt": "2026-12-18T09:57:55.531631+00:00",
+    "assets": [
+      {
+        "name": "dxvk-gplasync-v2.5.3-1.tar.gz",
+        "size": 9896445,
+        "sha256": "510046f5bc142d9f9e51a8e6a6e88974a2b290c0035da955668d0e8d7b425943"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 1174,
+        "sha256": "f06bd61779d71b8f5f41356c7c1faca009e8c56615d80f1f9ea09151be4fdf6f"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 96,
+        "sha256": "71e20f8e2874e72532fe03a52a885248802c7d7312e66f6486d896ff7980dd7a"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-gplasync-v2.4.1-1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-gplasync-v2.4.1-1",
+    "verifiedAt": "2026-12-18T09:58:06.280971+00:00",
+    "assets": [
+      {
+        "name": "dxvk-gplasync-v2.4.1-1.tar.gz",
+        "size": 9282347,
+        "sha256": "ee96eaf60d3d924434cced411b80d7f0669d97b7121db1890bf2b18e71f8a1f4"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 1174,
+        "sha256": "f8537138776df04715adac9fa8a08ed528462b97c6b508f6ce749edc5fc07f8b"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 96,
+        "sha256": "7001ce70462e4fe185a96cc0c6ab5509620f704e76aea0d75a987e73bf1f68ad"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-gplasync-v2.3.1-1",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-gplasync-v2.3.1-1",
+    "verifiedAt": "2026-12-18T09:58:20.835711+00:00",
+    "assets": [
+      {
+        "name": "dxvk-gplasync-v2.3.1-1.tar.gz",
+        "size": 8002738,
+        "sha256": "763bb5bd22c1f56925afbab3a4590c84b6d4776f2d6bdd2cdda943c3cb66d9b6"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 1159,
+        "sha256": "5a22bb7d589a0dc8045a91968a06058336b75be0fafcf964c31f3e6640d30d4f"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 96,
+        "sha256": "bd3a41ba04a18efd5edc8cd394112366fdec9f7331f8ce507beb63dc20542782"
+      }
+    ]
+  },
+  {
+    "tag": "upstream-dxvk-gplasync-v2.1-4",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/upstream-dxvk-gplasync-v2.1-4",
+    "verifiedAt": "2026-12-18T09:58:33.156264+00:00",
+    "assets": [
+      {
+        "name": "dxvk-gplasync-v2.1-4.tar.gz",
+        "size": 8717976,
+        "sha256": "85c547af3f1330ac1d3f9f92e1fac74fc3143a6b19fe441f77b687237171b844"
+      },
+      {
+        "name": "upstream-mirror.json",
+        "size": 1149,
+        "sha256": "2d00af0f39491991bea0c90e6b459f51c33f677b1f177604824fc9e1b6bedb7f"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 94,
+        "sha256": "866127b7555ffd594b14abe31363928c4bcd6b29d114b70aace885c4acf08bf6"
+      }
+    ]
+  }
+]

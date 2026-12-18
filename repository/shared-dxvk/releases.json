@@ -1,0 +1,539 @@
+{
+  "scope": {
+    "policy": "仅 2.x/3.x，每个 major.minor 分支选择最新正式补丁/修订，只保留一个 Wine tar.gz；跳过已确认 DLL 完全相同的 GPLAsync 2.2-4。",
+    "selectedBranches": 20,
+    "toPublish": 19,
+    "newVersionSeries": 16,
+    "updatesToExistingSeries": 3,
+    "skippedExactDuplicates": [
+      {
+        "sourceTag": "v2.2-4",
+        "family": "dxvk-gplasync",
+        "existingComponent": "native-dxvk-gplasync-2.2",
+        "reason": "全部 8 个 32/64 位 DLL 的 SHA-256 与现有组件一致"
+      }
+    ],
+    "releases": [
+      {
+        "family": "dxvk",
+        "tag": "v3.2.1",
+        "name": "dxvk-3.2.1.tar.gz"
+      },
+      {
+        "family": "dxvk",
+        "tag": "v3.1.1",
+        "name": "dxvk-3.1.1.tar.gz"
+      },
+      {
+        "family": "dxvk",
+        "tag": "v3.0.2",
+        "name": "dxvk-3.0.2.tar.gz"
+      },
+      {
+        "family": "dxvk",
+        "tag": "v2.7.1",
+        "name": "dxvk-2.7.1.tar.gz"
+      },
+      {
+        "family": "dxvk",
+        "tag": "v2.6.2",
+        "name": "dxvk-2.6.2.tar.gz"
+      },
+      {
+        "family": "dxvk",
+        "tag": "v2.5.3",
+        "name": "dxvk-2.5.3.tar.gz"
+      },
+      {
+        "family": "dxvk",
+        "tag": "v2.4.1",
+        "name": "dxvk-2.4.1.tar.gz"
+      },
+      {
+        "family": "dxvk",
+        "tag": "v2.3.1",
+        "name": "dxvk-2.3.1.tar.gz"
+      },
+      {
+        "family": "dxvk",
+        "tag": "v2.2",
+        "name": "dxvk-2.2.tar.gz"
+      },
+      {
+        "family": "dxvk",
+        "tag": "v2.1",
+        "name": "dxvk-2.1.tar.gz"
+      },
+      {
+        "family": "dxvk",
+        "tag": "v2.0",
+        "name": "dxvk-2.0.tar.gz"
+      },
+      {
+        "family": "dxvk-gplasync",
+        "tag": "v3.1.1-1",
+        "name": "dxvk-gplasync-v3.1.1-1.tar.gz"
+      },
+      {
+        "family": "dxvk-gplasync",
+        "tag": "v3.0-1",
+        "name": "dxvk-gplasync-v3.0-1.tar.gz"
+      },
+      {
+        "family": "dxvk-gplasync",
+        "tag": "v2.7.1-1",
+        "name": "dxvk-gplasync-v2.7.1-1.tar.gz"
+      },
+      {
+        "family": "dxvk-gplasync",
+        "tag": "v2.6.2-1",
+        "name": "dxvk-gplasync-v2.6.2-1.tar.gz"
+      },
+      {
+        "family": "dxvk-gplasync",
+        "tag": "v2.5.3-1",
+        "name": "dxvk-gplasync-v2.5.3-1.tar.gz"
+      },
+      {
+        "family": "dxvk-gplasync",
+        "tag": "v2.4.1-1",
+        "name": "dxvk-gplasync-v2.4.1-1.tar.gz"
+      },
+      {
+        "family": "dxvk-gplasync",
+        "tag": "v2.3.1-1",
+        "name": "dxvk-gplasync-v2.3.1-1.tar.gz"
+      },
+      {
+        "family": "dxvk-gplasync",
+        "tag": "v2.1-4",
+        "name": "dxvk-gplasync-v2.1-4.tar.gz"
+      }
+    ]
+  },
+  "releases": [
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v3.2.1",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v3.2.1",
+      "targetTag": "upstream-dxvk-v3.2.1",
+      "asset": {
+        "name": "dxvk-3.2.1.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v3.2.1/dxvk-3.2.1.tar.gz",
+        "size": 18671440,
+        "sha256": "18798917339c189a6b310f7f72a52fb85bbffc3b2c947b7934b5d271e522405c",
+        "sourceDigestVerified": true,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v3.1.1",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v3.1.1",
+      "targetTag": "upstream-dxvk-v3.1.1",
+      "asset": {
+        "name": "dxvk-3.1.1.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v3.1.1/dxvk-3.1.1.tar.gz",
+        "size": 18041512,
+        "sha256": "40565b4a724aadc4433fa4e010b4b23916d9b1f1baeee64e17186db94f54e608",
+        "sourceDigestVerified": true,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v3.0.2",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v3.0.2",
+      "targetTag": "upstream-dxvk-v3.0.2",
+      "asset": {
+        "name": "dxvk-3.0.2.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v3.0.2/dxvk-3.0.2.tar.gz",
+        "size": 17999049,
+        "sha256": "9c538924110a7cdef871ca36dee218c0774124374ffdeb38af4b76be55bdf7c2",
+        "sourceDigestVerified": true,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v2.7.1",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v2.7.1",
+      "targetTag": "upstream-dxvk-v2.7.1",
+      "asset": {
+        "name": "dxvk-2.7.1.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v2.7.1/dxvk-2.7.1.tar.gz",
+        "size": 10310666,
+        "sha256": "d85ce7c79f57ecd765aaa1b9e7007cb875e6fde9f6d331df799bce73d513ce87",
+        "sourceDigestVerified": true,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v2.6.2",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v2.6.2",
+      "targetTag": "upstream-dxvk-v2.6.2",
+      "asset": {
+        "name": "dxvk-2.6.2.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v2.6.2/dxvk-2.6.2.tar.gz",
+        "size": 10107492,
+        "sha256": "17761876556afd55736cb895d184f5a1c55d43350f1b1e3b129f8d28706d7992",
+        "sourceDigestVerified": true,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v2.5.3",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v2.5.3",
+      "targetTag": "upstream-dxvk-v2.5.3",
+      "asset": {
+        "name": "dxvk-2.5.3.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v2.5.3/dxvk-2.5.3.tar.gz",
+        "size": 9881540,
+        "sha256": "d8e6ef7d1168095165e1f8a98c7d5a4485b080467bb573d2a9ef3e3d79ea1eb8",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v2.4.1",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v2.4.1",
+      "targetTag": "upstream-dxvk-v2.4.1",
+      "asset": {
+        "name": "dxvk-2.4.1.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v2.4.1/dxvk-2.4.1.tar.gz",
+        "size": 9276868,
+        "sha256": "7b23db4e1386b5d9a3ec0d83daa8b06096b758639185c11a673373a5ae478d54",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v2.3.1",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v2.3.1",
+      "targetTag": "upstream-dxvk-v2.3.1",
+      "asset": {
+        "name": "dxvk-2.3.1.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v2.3.1/dxvk-2.3.1.tar.gz",
+        "size": 7993514,
+        "sha256": "c51416d873ced17a6a52d1fb288f887148e9ab7841f25233b6aae24853956d2c",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 11,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v2.2",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v2.2",
+      "targetTag": "upstream-dxvk-v2.2",
+      "asset": {
+        "name": "dxvk-2.2.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v2.2/dxvk-2.2.tar.gz",
+        "size": 7935306,
+        "sha256": "fcbede6da370d138f275ca05bc887f5a562f27cd8bd00f436706a7142cb51630",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 11,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v2.1",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v2.1",
+      "targetTag": "upstream-dxvk-v2.1",
+      "asset": {
+        "name": "dxvk-2.1.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v2.1/dxvk-2.1.tar.gz",
+        "size": 7832410,
+        "sha256": "329940b0c01226459f073d91ff1276d4d9c1c4c017303afe06193eb064502cde",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 11,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk",
+      "sourceRepository": "https://github.com/doitsujin/dxvk",
+      "sourceTag": "v2.0",
+      "sourceRelease": "https://github.com/doitsujin/dxvk/releases/tag/v2.0",
+      "targetTag": "upstream-dxvk-v2.0",
+      "asset": {
+        "name": "dxvk-2.0.tar.gz",
+        "url": "https://github.com/doitsujin/dxvk/releases/download/v2.0/dxvk-2.0.tar.gz",
+        "size": 7623654,
+        "sha256": "3852f8b4a0c23fd723c9ce06ba8c36d8f84d891755a5d00bec1cd7f609a62477",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 12,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ]
+        }
+      }
+    },
+    {
+      "family": "dxvk-gplasync",
+      "sourceRepository": "https://gitlab.com/Ph42oN/dxvk-gplasync",
+      "sourceTag": "v3.1.1-1",
+      "sourceRelease": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/releases/v3.1.1-1",
+      "targetTag": "upstream-dxvk-gplasync-v3.1.1-1",
+      "asset": {
+        "name": "dxvk-gplasync-v3.1.1-1.tar.gz",
+        "url": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v3.1.1-1.tar.gz?ref_type=heads",
+        "size": 18054024,
+        "sha256": "11b888a49e9f8724a950d19bfef2f5866f91f86a9fb1b31ce0160411271af115",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ],
+          "sourceRepositoryCommit": "04e50ed2c4dee43e64d30119b2c5b26a23e2b6a4",
+          "sourceGitBlob": "e34a7280e2c6c1f30f3d9eb6e3835ff09c84e70f",
+          "sourceGitBlobVerified": true
+        }
+      }
+    },
+    {
+      "family": "dxvk-gplasync",
+      "sourceRepository": "https://gitlab.com/Ph42oN/dxvk-gplasync",
+      "sourceTag": "v3.0-1",
+      "sourceRelease": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/releases/v3.0-1",
+      "targetTag": "upstream-dxvk-gplasync-v3.0-1",
+      "asset": {
+        "name": "dxvk-gplasync-v3.0-1.tar.gz",
+        "url": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v3.0-1.tar.gz?ref_type=heads",
+        "size": 17873192,
+        "sha256": "f3d13925baa8124a3b0a6b7cd46ff57e9204426beb42f243dcc17267f7c2c0dc",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ],
+          "sourceRepositoryCommit": "04e50ed2c4dee43e64d30119b2c5b26a23e2b6a4",
+          "sourceGitBlob": "7e18026c29fab3a3f10ab213ebf57507aafec7c9",
+          "sourceGitBlobVerified": true
+        }
+      }
+    },
+    {
+      "family": "dxvk-gplasync",
+      "sourceRepository": "https://gitlab.com/Ph42oN/dxvk-gplasync",
+      "sourceTag": "v2.7.1-1",
+      "sourceRelease": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/releases/v2.7.1-1",
+      "targetTag": "upstream-dxvk-gplasync-v2.7.1-1",
+      "asset": {
+        "name": "dxvk-gplasync-v2.7.1-1.tar.gz",
+        "url": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v2.7.1-1.tar.gz?ref_type=heads",
+        "size": 10327207,
+        "sha256": "590050b88be7b156cf641abe762e1ad47ebbe828f7f0edb2970aa4716ee3af6d",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ],
+          "sourceRepositoryCommit": "04e50ed2c4dee43e64d30119b2c5b26a23e2b6a4",
+          "sourceGitBlob": "c98644c8d1cdffdef735e42accc772fd23f34e73",
+          "sourceGitBlobVerified": true
+        }
+      }
+    },
+    {
+      "family": "dxvk-gplasync",
+      "sourceRepository": "https://gitlab.com/Ph42oN/dxvk-gplasync",
+      "sourceTag": "v2.6.2-1",
+      "sourceRelease": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/releases/v2.6.2-1",
+      "targetTag": "upstream-dxvk-gplasync-v2.6.2-1",
+      "asset": {
+        "name": "dxvk-gplasync-v2.6.2-1.tar.gz",
+        "url": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v2.6.2-1.tar.gz?ref_type=heads",
+        "size": 10125029,
+        "sha256": "c645d3f2550ff66d0a51ba27a535aaa7351fd087feb7b298e7283cb2a3ee173b",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ],
+          "sourceRepositoryCommit": "04e50ed2c4dee43e64d30119b2c5b26a23e2b6a4",
+          "sourceGitBlob": "6b6ab484327e8e46cd95b3dabbc00af321c06697",
+          "sourceGitBlobVerified": true
+        }
+      }
+    },
+    {
+      "family": "dxvk-gplasync",
+      "sourceRepository": "https://gitlab.com/Ph42oN/dxvk-gplasync",
+      "sourceTag": "v2.5.3-1",
+      "sourceRelease": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/releases/v2.5.3-1",
+      "targetTag": "upstream-dxvk-gplasync-v2.5.3-1",
+      "asset": {
+        "name": "dxvk-gplasync-v2.5.3-1.tar.gz",
+        "url": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v2.5.3-1.tar.gz?ref_type=heads",
+        "size": 9896445,
+        "sha256": "510046f5bc142d9f9e51a8e6a6e88974a2b290c0035da955668d0e8d7b425943",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ],
+          "sourceRepositoryCommit": "04e50ed2c4dee43e64d30119b2c5b26a23e2b6a4",
+          "sourceGitBlob": "47e6b8f74e7022a197a870e345ed249d62fec2ef",
+          "sourceGitBlobVerified": true
+        }
+      }
+    },
+    {
+      "family": "dxvk-gplasync",
+      "sourceRepository": "https://gitlab.com/Ph42oN/dxvk-gplasync",
+      "sourceTag": "v2.4.1-1",
+      "sourceRelease": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/releases/v2.4.1-1",
+      "targetTag": "upstream-dxvk-gplasync-v2.4.1-1",
+      "asset": {
+        "name": "dxvk-gplasync-v2.4.1-1.tar.gz",
+        "url": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v2.4.1-1.tar.gz?ref_type=heads",
+        "size": 9282347,
+        "sha256": "ee96eaf60d3d924434cced411b80d7f0669d97b7121db1890bf2b18e71f8a1f4",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 13,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ],
+          "sourceRepositoryCommit": "04e50ed2c4dee43e64d30119b2c5b26a23e2b6a4",
+          "sourceGitBlob": "944d657424468ab890308beb5959fd59907d6b97",
+          "sourceGitBlobVerified": true
+        }
+      }
+    },
+    {
+      "family": "dxvk-gplasync",
+      "sourceRepository": "https://gitlab.com/Ph42oN/dxvk-gplasync",
+      "sourceTag": "v2.3.1-1",
+      "sourceRelease": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/releases/v2.3.1-1",
+      "targetTag": "upstream-dxvk-gplasync-v2.3.1-1",
+      "asset": {
+        "name": "dxvk-gplasync-v2.3.1-1.tar.gz",
+        "url": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v2.3.1-1.tar.gz",
+        "size": 8002738,
+        "sha256": "763bb5bd22c1f56925afbab3a4590c84b6d4776f2d6bdd2cdda943c3cb66d9b6",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 11,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ],
+          "sourceRepositoryCommit": "04e50ed2c4dee43e64d30119b2c5b26a23e2b6a4",
+          "sourceGitBlob": "b37127d1184b6de7541ecef4d86733742ed8fe9c",
+          "sourceGitBlobVerified": true
+        }
+      }
+    },
+    {
+      "family": "dxvk-gplasync",
+      "sourceRepository": "https://gitlab.com/Ph42oN/dxvk-gplasync",
+      "sourceTag": "v2.1-4",
+      "sourceRelease": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/releases/v2.1-4",
+      "targetTag": "upstream-dxvk-gplasync-v2.1-4",
+      "asset": {
+        "name": "dxvk-gplasync-v2.1-4.tar.gz",
+        "url": "https://gitlab.com/Ph42oN/dxvk-gplasync/-/raw/main/releases/dxvk-gplasync-v2.1-4.tar.gz",
+        "size": 8717976,
+        "sha256": "85c547af3f1330ac1d3f9f92e1fac74fc3143a6b19fe441f77b687237171b844",
+        "sourceDigestVerified": false,
+        "validation": {
+          "archiveMembers": 15,
+          "peMachines": [
+            "0x14c",
+            "0x8664"
+          ],
+          "sourceRepositoryCommit": "04e50ed2c4dee43e64d30119b2c5b26a23e2b6a4",
+          "sourceGitBlob": "1435cdc7ffbb3f3c86bba49b5e71764115df6d84",
+          "sourceGitBlobVerified": true
+        }
+      }
+    }
+  ]
+}
