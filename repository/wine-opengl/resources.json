@@ -1,0 +1,1926 @@
+{
+  "schemaVersion": 1,
+  "preparedAt": "2026-12-18T12:42:35.391824+00:00",
+  "targetRepository": "jiaxinchen-max/termux-app-packages",
+  "targetTag": "wine-opengl-resources-20261218-r1",
+  "scope": "Verified resource mirrors only; no active App catalog registration or device runtime verification.",
+  "assets": [
+    {
+      "name": "virgl-23.1.9.tzst",
+      "size": 3481269,
+      "sha256": "614b1edc8e47c57b2cbb2d96f9c7ab5f5b1a89038de618a58b2faf9c64380e09",
+      "source": {
+        "url": "https://raw.githubusercontent.com/brunodev85/winlator-app/dce5d3f6486ad36981ec0d74e780f99e5a0a4530/app/src/main/assets/graphics_driver/virgl-23.1.9.tzst",
+        "sourceGitBlob": "4e0ec0cdedb11e506c966293806acb80d360d7bf",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virgl-23.1.9.tzst",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "mesa-virgl-client",
+      "role": "guest-opengl-client",
+      "sourceVersion": "23.1.9",
+      "runtimeCompatibility": "requires-matching-client-ABI-libraries-and-vtest-host",
+      "binaries": [
+        {
+          "path": "usr/lib/libGL.so.1.7.0",
+          "size": 14379544,
+          "sha256": "531e3dc809281feadcc2120abc6d9f88025d92d567ac32eed9c376bd9e4e04f6",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [
+            "GLIBC_2.17",
+            "GLIBC_2.25",
+            "GLIBC_2.27",
+            "GLIBC_2.29",
+            "GLIBC_2.32",
+            "GLIBC_2.33",
+            "GLIBC_2.34",
+            "GLIBC_2.38"
+          ],
+          "mesaVersionMarkers": [
+            "Mesa 23.1.9"
+          ],
+          "needed": [
+            "libglapi.so.0",
+            "libexpat.so.1",
+            "libX11.so.6",
+            "libz.so.1",
+            "libXext.so.6",
+            "libdrm.so.2",
+            "libstdc++.so.6",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6",
+            "ld-linux-aarch64.so.1"
+          ]
+        }
+      ],
+      "abi": "linux-glibc-aarch64"
+    },
+    {
+      "name": "virgl-mesa-18.7z",
+      "size": 2617716,
+      "sha256": "d2b725ffb78d140213f1a6c6830692e4cc6b8c6c3e63eb7118ad40dccca171f0",
+      "source": {
+        "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/virgl-mesa-v1/virgl-mesa.tar.xz",
+        "parentArchiveMember": "glibc/opt/libs/mesa/virgl-mesa-18.7z",
+        "parentArchiveSha256": "377914515f2f0bdcc2fd74408b5d4f7fe1c18bb3dd9d6bfa62a7240ba5d2483d",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virgl-mesa-18.7z",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "mesa-virgl-client",
+      "role": "guest-opengl-client",
+      "sourceVersion": "mesa-18",
+      "runtimeCompatibility": "requires-matching-client-ABI-libraries-and-vtest-host",
+      "binaries": [
+        {
+          "path": "lib/libGL.so.1",
+          "size": 10196785,
+          "sha256": "13595e82133c1b0a3ed524e89dcededf3f59fbc8030cf0b6e20e22e229dfe24a",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [
+            "GLIBC_2.17",
+            "GLIBC_2.27",
+            "GLIBC_2.28",
+            "GLIBC_2.29",
+            "GLIBC_2.32",
+            "GLIBC_2.33",
+            "GLIBC_2.34"
+          ],
+          "mesaVersionMarkers": [
+            "Mesa 18.3.0-devel"
+          ],
+          "needed": [
+            "libglapi.so.0",
+            "libX11.so.6",
+            "libXext.so.6",
+            "libsensors.so.5",
+            "libz.so.1",
+            "libstdc++.so.6",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6",
+            "ld-linux-aarch64.so.1"
+          ]
+        },
+        {
+          "path": "lib/libglapi.so.0",
+          "size": 507049,
+          "sha256": "ea36cceb2d34ff7cda68ea010f94b67846c6b91a9ec265dfcd640f4e0c774d94",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [
+            "GLIBC_2.17",
+            "GLIBC_2.34"
+          ],
+          "mesaVersionMarkers": [],
+          "needed": [
+            "libc.so.6",
+            "ld-linux-aarch64.so.1"
+          ]
+        }
+      ],
+      "abi": "linux-glibc-aarch64"
+    },
+    {
+      "name": "virgl-mesa-19.7z",
+      "size": 2778834,
+      "sha256": "ae523c272a9b3a11563d6b8fe26f2c6c65c408aa865300eafe603378614448ea",
+      "source": {
+        "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/virgl-mesa-v1/virgl-mesa.tar.xz",
+        "parentArchiveMember": "glibc/opt/libs/mesa/virgl-mesa-19.7z",
+        "parentArchiveSha256": "377914515f2f0bdcc2fd74408b5d4f7fe1c18bb3dd9d6bfa62a7240ba5d2483d",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virgl-mesa-19.7z",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "mesa-virgl-client",
+      "role": "guest-opengl-client",
+      "sourceVersion": "mesa-19",
+      "runtimeCompatibility": "requires-matching-client-ABI-libraries-and-vtest-host",
+      "binaries": [
+        {
+          "path": "lib/libGL.so.1",
+          "size": 10852177,
+          "sha256": "8748a9c7fbd7fb33209e78c00cd767d2182f19e063b9ffda0a890e139a1146f6",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [
+            "GLIBC_2.17",
+            "GLIBC_2.27",
+            "GLIBC_2.28",
+            "GLIBC_2.29",
+            "GLIBC_2.32",
+            "GLIBC_2.33",
+            "GLIBC_2.34"
+          ],
+          "mesaVersionMarkers": [
+            "Mesa 19.1.8"
+          ],
+          "needed": [
+            "libglapi.so.0",
+            "libX11.so.6",
+            "libXext.so.6",
+            "libsensors.so.5",
+            "libz.so.1",
+            "libstdc++.so.6",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6",
+            "ld-linux-aarch64.so.1"
+          ]
+        },
+        {
+          "path": "lib/libglapi.so.0",
+          "size": 394697,
+          "sha256": "bcd4775fc7b66d260997bb268a0c1bd6ae135271b043bc9a9598d6f4aa6440cc",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [
+            "GLIBC_2.17",
+            "GLIBC_2.34"
+          ],
+          "mesaVersionMarkers": [],
+          "needed": [
+            "libc.so.6",
+            "ld-linux-aarch64.so.1"
+          ]
+        }
+      ],
+      "abi": "linux-glibc-aarch64"
+    },
+    {
+      "name": "virgl-mesa-22.7z",
+      "size": 3124745,
+      "sha256": "1eb5f4e42eb4e0e5be9f6eebbe4a79a1c87b240bcbcfea30cd354c865bdc4be6",
+      "source": {
+        "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/virgl-mesa-v1/virgl-mesa.tar.xz",
+        "parentArchiveMember": "glibc/opt/libs/mesa/virgl-mesa-22.7z",
+        "parentArchiveSha256": "377914515f2f0bdcc2fd74408b5d4f7fe1c18bb3dd9d6bfa62a7240ba5d2483d",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virgl-mesa-22.7z",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "mesa-virgl-client",
+      "role": "guest-opengl-client",
+      "sourceVersion": "mesa-22",
+      "runtimeCompatibility": "requires-matching-client-ABI-libraries-and-vtest-host",
+      "binaries": [
+        {
+          "path": "lib/libGL.so.1",
+          "size": 13932505,
+          "sha256": "593e9b73d24b7c99bc1b9b53e9acec5cb9642165dc644aedb7078af46478e579",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [
+            "GLIBC_2.17",
+            "GLIBC_2.25",
+            "GLIBC_2.27",
+            "GLIBC_2.28",
+            "GLIBC_2.29",
+            "GLIBC_2.32",
+            "GLIBC_2.33",
+            "GLIBC_2.34"
+          ],
+          "mesaVersionMarkers": [
+            "Mesa 22.1.7"
+          ],
+          "needed": [
+            "libglapi.so.0",
+            "libX11.so.6",
+            "libXext.so.6",
+            "libz.so.1",
+            "libzstd.so.1",
+            "libsensors.so.5",
+            "libexpat.so.1",
+            "libstdc++.so.6",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6",
+            "ld-linux-aarch64.so.1"
+          ]
+        },
+        {
+          "path": "lib/libglapi.so.0",
+          "size": 591337,
+          "sha256": "6263b301feae683d09cf6fb1d54817138d6150e590b27a0ccb2c59a5d712c32f",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [
+            "GLIBC_2.17",
+            "GLIBC_2.34"
+          ],
+          "mesaVersionMarkers": [],
+          "needed": [
+            "libc.so.6",
+            "ld-linux-aarch64.so.1"
+          ]
+        }
+      ],
+      "abi": "linux-glibc-aarch64"
+    },
+    {
+      "name": "virgl-mesa-24.7z",
+      "size": 2954291,
+      "sha256": "0a337e66d33dd6c3db1b8930a249c27038889da7f29c994f72da10378d643043",
+      "source": {
+        "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/virgl-mesa-v1/virgl-mesa.tar.xz",
+        "parentArchiveMember": "glibc/opt/libs/mesa/virgl-mesa-24.7z",
+        "parentArchiveSha256": "377914515f2f0bdcc2fd74408b5d4f7fe1c18bb3dd9d6bfa62a7240ba5d2483d",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virgl-mesa-24.7z",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "mesa-virgl-client",
+      "role": "guest-opengl-client",
+      "sourceVersion": "mesa-24",
+      "runtimeCompatibility": "requires-matching-client-ABI-libraries-and-vtest-host",
+      "binaries": [
+        {
+          "path": "lib/libGL.so.1",
+          "size": 14522537,
+          "sha256": "2160869acd3069f35b896cdbfe5b76e51ec5c0acf391300bf40c3d0502f12547",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [
+            "GLIBC_2.17",
+            "GLIBC_2.25",
+            "GLIBC_2.27",
+            "GLIBC_2.29",
+            "GLIBC_2.32",
+            "GLIBC_2.33",
+            "GLIBC_2.34"
+          ],
+          "mesaVersionMarkers": [
+            "Mesa 24.0.0-devel"
+          ],
+          "needed": [
+            "libglapi.so.0",
+            "libX11.so.6",
+            "libz.so.1",
+            "libzstd.so.1",
+            "libXext.so.6",
+            "libdrm.so.2",
+            "libsensors.so.5",
+            "libexpat.so.1",
+            "libstdc++.so.6",
+            "libm.so.6",
+            "libgcc_s.so.1",
+            "libc.so.6",
+            "ld-linux-aarch64.so.1"
+          ]
+        },
+        {
+          "path": "lib/libglapi.so.0",
+          "size": 460177,
+          "sha256": "fd0cfbd74217670f703b5cf2d11dbad0222a6f2f7a93a14d23725f0c5afe9327",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [
+            "GLIBC_2.17",
+            "GLIBC_2.34"
+          ],
+          "mesaVersionMarkers": [],
+          "needed": [
+            "libc.so.6",
+            "ld-linux-aarch64.so.1"
+          ]
+        }
+      ],
+      "abi": "linux-glibc-aarch64"
+    },
+    {
+      "name": "virglrenderer_1.1.0-latest_aarch64.deb",
+      "size": 568724,
+      "sha256": "f8331243e9ee5db9c47f5977e0b51a3bc8307bb8cd4f94bac0a682f6bf89e503",
+      "source": {
+        "name": "virglrenderer_1.1.0-latest_aarch64.deb",
+        "url": "https://github.com/ar37-rs/virgl-angle/releases/download/old/virglrenderer_1.1.0-latest_aarch64.deb",
+        "size": 568724,
+        "sha256": "f8331243e9ee5db9c47f5977e0b51a3bc8307bb8cd4f94bac0a682f6bf89e503",
+        "sourceDigest": null,
+        "sourceDigestVerified": null
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virglrenderer_1.1.0-latest_aarch64.deb",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "debControl": "Package: virglrenderer\nArchitecture: aarch64\nMaintainer: @termux\nVersion: 1.1.0-19\nHomepage: https://virgil3d.github.io/\nDepends: libdrm, libepoxy, libglvnd, libx11, mesa\nDescription: A virtual 3D GPU for use inside qemu virtual machines\n",
+      "family": "virglrenderer-host",
+      "abi": "android-bionic-aarch64",
+      "sourceVersion": "1.1.0-19",
+      "role": "host-server",
+      "coInstallation": "requires-private-loader-and-socket-adapter",
+      "binaries": [
+        {
+          "path": "data/data/com.termux/files/usr/bin/virgl_render_server",
+          "size": 2456464,
+          "sha256": "cb511be4e5baa425f87f9e2e2e8816d8c83f3bae76d1ec18850c5e0e2309c9a7",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [],
+          "mesaVersionMarkers": [],
+          "needed": [
+            "libvulkan.so.1",
+            "libc.so"
+          ]
+        },
+        {
+          "path": "data/data/com.termux/files/usr/bin/virgl_test_server",
+          "size": 71264,
+          "sha256": "8e8466d5ab504bd8a50964c9077c428fc1f06151a7426441d324cc587bff5e3e",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [],
+          "mesaVersionMarkers": [],
+          "needed": [
+            "libvirglrenderer.so.1",
+            "libc.so"
+          ]
+        },
+        {
+          "path": "data/data/com.termux/files/usr/lib/libvirglrenderer.so.1.9.0",
+          "size": 3052864,
+          "sha256": "3423fd864e226789447164fef103048418af496789a8ec6af058178daeb17a8e",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [],
+          "mesaVersionMarkers": [],
+          "needed": [
+            "libm.so",
+            "libepoxy.so",
+            "libdrm.so",
+            "libgbm.so",
+            "libX11.so",
+            "libvulkan.so.1",
+            "libc.so"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "virglrenderer_1.1.1-latest_aarch64.deb",
+      "size": 584248,
+      "sha256": "46807fa5a12b06739662a8d53d809a11280eee0668a6a441c6b76ae3ecb198ab",
+      "source": {
+        "name": "virglrenderer_1.1.1-latest_aarch64.deb",
+        "url": "https://github.com/ar37-rs/virgl-angle/releases/download/latest/virglrenderer_1.1.1-latest_aarch64.deb",
+        "size": 584248,
+        "sha256": "46807fa5a12b06739662a8d53d809a11280eee0668a6a441c6b76ae3ecb198ab",
+        "sourceDigest": "sha256:46807fa5a12b06739662a8d53d809a11280eee0668a6a441c6b76ae3ecb198ab",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virglrenderer_1.1.1-latest_aarch64.deb",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "debControl": "Package: virglrenderer\nArchitecture: aarch64\nMaintainer: @termux\nVersion: 1.1.1-5\nHomepage: https://virgil3d.github.io/\nDepends: libdrm, libepoxy, libglvnd, libx11, mesa\nDescription: A virtual 3D GPU for use inside qemu virtual machines\n",
+      "family": "virglrenderer-host",
+      "abi": "android-bionic-aarch64",
+      "sourceVersion": "1.1.1-5",
+      "role": "host-server",
+      "coInstallation": "requires-private-loader-and-socket-adapter",
+      "binaries": [
+        {
+          "path": "data/data/com.termux/files/usr/bin/virgl_render_server",
+          "size": 2591168,
+          "sha256": "cb280aa627d0b89fcd11ec789425d8f35d7dc0a878e4f386a56aa772dea077f6",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [],
+          "mesaVersionMarkers": [],
+          "needed": [
+            "libdl.so",
+            "libc.so"
+          ]
+        },
+        {
+          "path": "data/data/com.termux/files/usr/bin/virgl_test_server",
+          "size": 86600,
+          "sha256": "495066177495a2634824d7b4846d53d5c97a288a3d5d424fe30a7e97305358c9",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [],
+          "mesaVersionMarkers": [],
+          "needed": [
+            "libvirglrenderer.so.1",
+            "libdrm.so",
+            "libc.so"
+          ]
+        },
+        {
+          "path": "data/data/com.termux/files/usr/lib/libvirglrenderer.so.1.9.1",
+          "size": 3187888,
+          "sha256": "1e6d12b3a954d1b9d87570b1e6ec147d981a0ffdb8dedf0523465886bc438d71",
+          "format": "ELF",
+          "elfClass": 2,
+          "machine": 183,
+          "glibcSymbolVersions": [],
+          "mesaVersionMarkers": [],
+          "needed": [
+            "libm.so",
+            "libepoxy.so",
+            "libdrm.so",
+            "libgbm.so",
+            "libX11.so",
+            "libdl.so",
+            "libc.so"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wined3d-10.0.tzst",
+      "size": 3509091,
+      "sha256": "6b85af76c76ac11ca08fd96b4547eae3b4fbf11825a93f918fcd9b360b3bdb9e",
+      "source": {
+        "name": "wined3d-10.0.tzst",
+        "url": "https://raw.githubusercontent.com/brunodev85/winlator/21fb449e9792825dfbaa220c307c0da7f18d074d/installable_components/wined3d/wined3d-10.0.tzst",
+        "size": 3509091,
+        "sha256": "6b85af76c76ac11ca08fd96b4547eae3b4fbf11825a93f918fcd9b360b3bdb9e",
+        "sourceDigest": "bb6eb610762613d016142302df20a93cc2c0620c",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-10.0.tzst",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "wined3d",
+      "abi": "windows-pe-x86-and-x86_64",
+      "role": "direct3d-opengl-wrapper",
+      "sourceVersion": "10.0",
+      "candidateBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "runtimeCompatibility": "requires-Wine-OpenGL-bridge-and-per-version-validation",
+      "binaries": [
+        {
+          "path": "system32/d3d10.dll",
+          "size": 405676,
+          "sha256": "8d008518c5a39229cb6d18d1465dfc613054eb9bdee088bfcb5cc53f6e3d090d",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10_1.dll",
+          "size": 87035,
+          "sha256": "6e82d2d4f808a6878984c0290a1b12e06d3a32bed1caaeba95d3467d34647706",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10core.dll",
+          "size": 76420,
+          "sha256": "b8281e60fbd9010044a7bc6273bb60d2ed498abd5173d3862400c4719b6c4c0b",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d11.dll",
+          "size": 836186,
+          "sha256": "d76865310e4807eccd3528f7cb708748e6934e2d42c668a2d16de40bcb33b0d2",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d8.dll",
+          "size": 286078,
+          "sha256": "ecb9ced670ded29fb04a46e4afb2f457d8c3d669a72309deda311aeb5ee405a2",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d9.dll",
+          "size": 348379,
+          "sha256": "027417a6d0d883532fd819ee6f476f416979df928265ca848f45faa5f4f9534f",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/ddraw.dll",
+          "size": 893500,
+          "sha256": "9cebbb2778b007d2fc2fa54d4f2fecce0fe51f1bfecbb5b31a890b62181da8be",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/dxgi.dll",
+          "size": 522850,
+          "sha256": "2779bb04eaae6630560b50e040ab25960cfdd9ccd7aa552f7e23cf3128feaf64",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/wined3d.dll",
+          "size": 3645012,
+          "sha256": "4c2a755f52357dfd250095475e8fc59d31b2a6749fbf99435606c6b3c7285b17",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "syswow64/d3d10.dll",
+          "size": 408528,
+          "sha256": "893e7aee1b4bb869f03d86bfae3b442e8b0ddb502e0e4ddaefa0c01ce4507612",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10_1.dll",
+          "size": 78132,
+          "sha256": "6ab7f17c4cc90134e2773125382dd68b9f127b67d7d5a0c1c5e067825214a099",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10core.dll",
+          "size": 71969,
+          "sha256": "d8db3c3d885c88be9701ac36093ce1f003dd74261fff90afd95c026f3d00cec7",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d11.dll",
+          "size": 861241,
+          "sha256": "c5844d12d60449854aebc52b3d33c2f8b878241e9384e4d5905753ac214ea730",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d8.dll",
+          "size": 284502,
+          "sha256": "31f972b16fa757438d157331358968c4e886c3f7ac4eb1fe80df8aaadb8f6077",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d9.dll",
+          "size": 358473,
+          "sha256": "81b82b0bcfca27acea00d0ebccde1ee041fd644b71ae01fe8c249885bb146e31",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/ddraw.dll",
+          "size": 919941,
+          "sha256": "77a0fdca5227e98e48718d609ec6bb136fdd9284fdab558dabf651e77d959d0a",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/dxgi.dll",
+          "size": 524277,
+          "sha256": "b1344785bec1ac77b1a1ad87e8309f54edb439ad3758d94f1f40107034d52e93",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/wined3d.dll",
+          "size": 3802311,
+          "sha256": "7a2afbec22c465cc97a7dbbbbaae60aaf38652865b4c116e282a27cbb8a898f5",
+          "format": "PE",
+          "machine": "0x14c"
+        }
+      ],
+      "d3d12Files": [],
+      "d3d12SelectionSupported": false
+    },
+    {
+      "name": "wined3d-4.13.7z",
+      "size": 1680416,
+      "sha256": "2e130ac675d4530f2a8a2fc26269198b5f8dbc4a80f865a118720e26693695f8",
+      "source": {
+        "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wined3d-v1/wined3d.tar.xz",
+        "parentArchiveMember": "glibc/opt/libs/d3d/wined3d-4.13.7z",
+        "parentArchiveSha256": "5f02f7fc7255cac90c315e0932fb97188e2c598c6d8335310897c54a0f9ea981",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-4.13.7z",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "wined3d",
+      "abi": "windows-pe-x86-and-x86_64",
+      "role": "direct3d-opengl-wrapper",
+      "sourceVersion": "4.13",
+      "candidateBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "runtimeCompatibility": "requires-Wine-OpenGL-bridge-and-per-version-validation",
+      "binaries": [
+        {
+          "path": "system32/d3d10.dll",
+          "size": 633958,
+          "sha256": "fb703c579e66496c0b16bd55929ee1f071e3b11588f6d206a414c702f538f6b7",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10_1.dll",
+          "size": 343586,
+          "sha256": "d077809ad9a6e0890b37024cea8281316ce7aac90520684c282c5d16b740d0d3",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10core.dll",
+          "size": 349641,
+          "sha256": "3658b7d41f6785a0e34aa22ce1e713d0746a433e2053ae884a131725d7c544a7",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d11.dll",
+          "size": 869385,
+          "sha256": "0015ffd6f15c399e907c6f0218b7278cb69a7d9d711590546a0fde1e718847b8",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d8.dll",
+          "size": 507779,
+          "sha256": "b7a0181b43f384bae8fb30016cb4ec55261dd89544ea40768c49c8330d0ad683",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d9.dll",
+          "size": 568803,
+          "sha256": "56fd0dc8ba9ef21f77191fb0e3789d55955bd28208e1a29b6659c0bf29362afb",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/ddraw.dll",
+          "size": 910443,
+          "sha256": "2d633b086aa27a1b92d1f97fb0871e9440d227f2684c7c82a55a9774e5ff4558",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/dxgi.dll",
+          "size": 599597,
+          "sha256": "8c6089e044bdcccc895a9a9b1068406b586ee6f865c55636bdcb36cba1f298ac",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/wined3d.dll",
+          "size": 1908023,
+          "sha256": "5445b9a851f2323fd1eac88bc7527f2736129af2aa52c9bf120bb939bb21201e",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "syswow64/d3d10.dll",
+          "size": 584842,
+          "sha256": "a8dd766b498840296d8d42100e21dd59096f9a31d11614bb594c0eab883f57fc",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10_1.dll",
+          "size": 296478,
+          "sha256": "ad65d5f9f3e085b11116825542c66eb4fdd0dd86a2b42abc11480306547f4fb0",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10core.dll",
+          "size": 302974,
+          "sha256": "79a988df9726928d8bc1b8bb9317d98cc41cbdc149ffde7ec71f4d6265e5949a",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d11.dll",
+          "size": 812759,
+          "sha256": "54b0df8b96f39262c90cbca19b06aab3af6159eab7cb142685ab3b39816fa6c2",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d8.dll",
+          "size": 457535,
+          "sha256": "47d01290963bbdc2a24307d1dfeb59341d15796ced646ac7ac33e3e42c00bdfb",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d9.dll",
+          "size": 516351,
+          "sha256": "7692af4af68b16590e031e9bf28309dd5398ca6c9928648874c0e18d6ed018e1",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/ddraw.dll",
+          "size": 850560,
+          "sha256": "2b99fa0bf92be055e5d4e338cd2b47a62fda31630acc511015b31c6fd03590e0",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/dxgi.dll",
+          "size": 548248,
+          "sha256": "f8cdc56f64597da5c51e1f20ba658a14931c7f2b8014ffd4d6fd0ee67ed30bb9",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/wined3d.dll",
+          "size": 1845069,
+          "sha256": "f690d986af31c759d76bd1083664b308b2a7cee403ae8b9e6345431e2f83e9f2",
+          "format": "PE",
+          "machine": "0x14c"
+        }
+      ],
+      "d3d12Files": [],
+      "d3d12SelectionSupported": false
+    },
+    {
+      "name": "wined3d-4.21.tzst",
+      "size": 2081266,
+      "sha256": "48f2479432faf7b92de35816e007cd5dc0592c4dd2a507872023b0925cf830f3",
+      "source": {
+        "name": "wined3d-4.21.tzst",
+        "url": "https://raw.githubusercontent.com/brunodev85/winlator/21fb449e9792825dfbaa220c307c0da7f18d074d/installable_components/wined3d/wined3d-4.21.tzst",
+        "size": 2081266,
+        "sha256": "48f2479432faf7b92de35816e007cd5dc0592c4dd2a507872023b0925cf830f3",
+        "sourceDigest": "3a5147023eabeacf09107356dde307e22e5221b6",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-4.21.tzst",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "wined3d",
+      "abi": "windows-pe-x86-and-x86_64",
+      "role": "direct3d-opengl-wrapper",
+      "sourceVersion": "4.21",
+      "candidateBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "runtimeCompatibility": "requires-Wine-OpenGL-bridge-and-per-version-validation",
+      "binaries": [
+        {
+          "path": "system32/d3d10.dll",
+          "size": 528117,
+          "sha256": "c9f3f95defbdb812092020bb7f1d5c329000610938e6017e9e4150ccb3298f0e",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10_1.dll",
+          "size": 300306,
+          "sha256": "18cda8a512c0a688f47dcdafda394a7c24d626fdd95d0e0833653919262677af",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10core.dll",
+          "size": 306361,
+          "sha256": "b829ada94024f329f4a9d2604ce0559f2689c4308b02b1ed059094756536530a",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d11.dll",
+          "size": 830388,
+          "sha256": "54d0dacd23940a91e547325d43f449c3f59a2e260f4417958c8f253f9cd4c144",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d8.dll",
+          "size": 473027,
+          "sha256": "b2bcf8a5ff79737651d1d49dfbd944e73617461cdbb7e35718b61c0533b30790",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d9.dll",
+          "size": 534867,
+          "sha256": "8d9c7789783c48da61df662f0b42f0f7e594dee48a5684759999e7415f3f9118",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/ddraw.dll",
+          "size": 877843,
+          "sha256": "3751bf05f817a4b3ee317119492503ccfbabaec0898d234b81041ac81d6cb3c6",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/dxgi.dll",
+          "size": 587395,
+          "sha256": "e39b4f7717da4fb902cbd2aff85a9a6618f5677007f453ea9d63f90d64a1e7de",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/wined3d.dll",
+          "size": 1938109,
+          "sha256": "bfafb474ce354e90d1b0c6add37ff20afbd6a40cc9e32543fe71782bfeffc142",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "syswow64/d3d10.dll",
+          "size": 475296,
+          "sha256": "7f7e3849a8b48330802e2200667c94479f4c6c220413b0955b7763536ceae18e",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10_1.dll",
+          "size": 252396,
+          "sha256": "8b85b46b039e985b7d55a0377bb74b488a26600b0aed6438058bfd2c164b26b6",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10core.dll",
+          "size": 258892,
+          "sha256": "cf106beb96bcab1f09a6ef80ac1af156d8b583e6a3edfde6ddf64f60da3da0e0",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d11.dll",
+          "size": 778886,
+          "sha256": "0874984fe004c57f116042d8d9e1c8d10a1af62c9f66bceb069eb28a5726d29a",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d8.dll",
+          "size": 421888,
+          "sha256": "2ed6ed6c30212c304e41742ce707932baa900a9b6bded892e1fb7c2638986326",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d9.dll",
+          "size": 482001,
+          "sha256": "aedf7287edad9e73a91088652690976385230511b126949ae72c87d03890ca0a",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/ddraw.dll",
+          "size": 819769,
+          "sha256": "18fe7897f8a485c66fac5ff2f393324986d6473f435d86c76766cbaa2a695f97",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/dxgi.dll",
+          "size": 537870,
+          "sha256": "7cc6cc6260c82f76752538a7c608053dd91fdaf31089b0db05c01a1ef10edfcd",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/wined3d.dll",
+          "size": 1875973,
+          "sha256": "085051c84502aa52e57226ae73f24834000b32a3c7bf372d6a53d4109fcf1e96",
+          "format": "PE",
+          "machine": "0x14c"
+        }
+      ],
+      "d3d12Files": [],
+      "d3d12SelectionSupported": false
+    },
+    {
+      "name": "wined3d-7.2.7z",
+      "size": 1869507,
+      "sha256": "b364c3001ea188c441d88015e5edb334c0446bcc1367392263d620db1a129145",
+      "source": {
+        "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wined3d-v1/wined3d.tar.xz",
+        "parentArchiveMember": "glibc/opt/libs/d3d/wined3d-7.2.7z",
+        "parentArchiveSha256": "5f02f7fc7255cac90c315e0932fb97188e2c598c6d8335310897c54a0f9ea981",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-7.2.7z",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "wined3d",
+      "abi": "windows-pe-x86-and-x86_64",
+      "role": "direct3d-opengl-wrapper",
+      "sourceVersion": "7.2",
+      "candidateBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "runtimeCompatibility": "requires-Wine-OpenGL-bridge-and-per-version-validation",
+      "binaries": [
+        {
+          "path": "system32/d3d10.dll",
+          "size": 339789,
+          "sha256": "85ed4e487c15e875514fa898d5890bc93a70b9bb4c18f0400985da53b8db1af5",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10_1.dll",
+          "size": 87429,
+          "sha256": "f2b070c7545c8d90a1651193f6d92d4a95b4e7d4712e5134677a32d693da4ff7",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10core.dll",
+          "size": 85387,
+          "sha256": "909945ee003e7d7d5cd19b4ceaa8800691f3aa082c137d47e62de085ff6c79d6",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d11.dll",
+          "size": 628727,
+          "sha256": "5d51725dec0125b1ab920e8b4c9868255a48f64ffb882e70cc2d87d0a5f71d26",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d8.dll",
+          "size": 248767,
+          "sha256": "8a0e8937bf35660476876a091bc08ca05d468e3e91edf20ce71f85ddfabf3638",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d9.dll",
+          "size": 309191,
+          "sha256": "8f20792014d967c04fb9f0c5ff5ced2d4bb8a07f3d3afc2c0a998210227f36ce",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/ddraw.dll",
+          "size": 666460,
+          "sha256": "616b3d5deaabb33beaa548eaf513d6d853a983cc4536c14b7d25263bdcccfe53",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/dxgi.dll",
+          "size": 684483,
+          "sha256": "f13d90649f9c291b2f85c3b2d26e6379aa4b91a7eb41eb4f3058ef3e742c6805",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/wined3d.dll",
+          "size": 2243735,
+          "sha256": "3ed37185d8499613f559c7ed5c422e37721bafebf68880c554b0d917fae06443",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "syswow64/d3d10.dll",
+          "size": 339789,
+          "sha256": "b60c952fbd6222e6573031fbb3e5ee28bd868c10236a92962066f36e5e16de56",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10_1.dll",
+          "size": 87429,
+          "sha256": "088588a488efdf8a16161481052c566a131964be9bf7ac2c81aca1cad886954f",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10core.dll",
+          "size": 85387,
+          "sha256": "d7c3b49c5cf7ac9a20a4a01f191d53976beb2be02b7a9b5461768b2ee4699078",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d11.dll",
+          "size": 628727,
+          "sha256": "f373e18eb4116596b2d326dbb629400c316d1941a14cac6b53d550b220a8b15a",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d8.dll",
+          "size": 248767,
+          "sha256": "89c9ea03d06cf422d81ae847dcdb757fabf797801e0650b9ce9ea87d7c434acf",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d9.dll",
+          "size": 309191,
+          "sha256": "4d5032f27488fa57f35e751f51a3b6a4b673afaee5fdc5a46ad0007900fc5971",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/ddraw.dll",
+          "size": 666460,
+          "sha256": "c7aee959072930cffe2a4d467ceb5644ede1317f0d4796b6d10f88404945d75e",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/dxgi.dll",
+          "size": 684483,
+          "sha256": "5889584e81730c06a971c007e8dfa5bdb5fe2976c6cf546aed2f9216e0bfb42b",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/wined3d.dll",
+          "size": 2238322,
+          "sha256": "c5f5592e11e541f0bd00d28c36cc2c843036447de6c03a8d70fe3e879f5768b0",
+          "format": "PE",
+          "machine": "0x14c"
+        }
+      ],
+      "d3d12Files": [],
+      "d3d12SelectionSupported": false
+    },
+    {
+      "name": "wined3d-7.21.7z",
+      "size": 2583989,
+      "sha256": "2e7db7d2cc9ce6ea3d58d51a0446343a1d2c0393ff4a1078d7be18dc15c37c36",
+      "source": {
+        "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wined3d-v1/wined3d.tar.xz",
+        "parentArchiveMember": "glibc/opt/libs/d3d/wined3d-7.21.7z",
+        "parentArchiveSha256": "5f02f7fc7255cac90c315e0932fb97188e2c598c6d8335310897c54a0f9ea981",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-7.21.7z",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "wined3d",
+      "abi": "windows-pe-x86-and-x86_64",
+      "role": "direct3d-opengl-wrapper",
+      "sourceVersion": "7.21",
+      "candidateBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "runtimeCompatibility": "requires-Wine-OpenGL-bridge-and-per-version-validation",
+      "binaries": [
+        {
+          "path": "system32/d3d10.dll",
+          "size": 376231,
+          "sha256": "5141231d8dff32649fde640fc1c08d6fb45361f2dd1797f9d70608597ba89896",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10_1.dll",
+          "size": 91134,
+          "sha256": "4036f3c981c1997d9148626b440b296367fa9395d5653c998a7e97e86620b889",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10core.dll",
+          "size": 88886,
+          "sha256": "58ea372b525735a3371a35f787a6ed0ff715f30fe109c813acdc2bebdc9a5d96",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d11.dll",
+          "size": 763009,
+          "sha256": "6787dadf56682f903a05a5ea770dce15f27d423a97ca38922e670989e518eed1",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d8.dll",
+          "size": 286805,
+          "sha256": "5899f25449c6fc7bd49415a41d873d4145ac16f5669dccdd1c5d7347f1b9de45",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d9.dll",
+          "size": 347603,
+          "sha256": "10bd03b99cfc9cafb744e0f6fc1f5951126145f0dca2e0404ebee2599b338d55",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/ddraw.dll",
+          "size": 849450,
+          "sha256": "9a06aa3aa658f54f1a0d2297df9fe0d27dcc6a6060c2c68d14b49c623925e6dc",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/dxgi.dll",
+          "size": 483629,
+          "sha256": "b8192744813a12ffe29793f2ae6fccbf37ab9b5d6925e4f5f815285b53fee0c9",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/wined3d.dll",
+          "size": 3102801,
+          "sha256": "d3f388f40f6359d4472df8f9bb1e8bb32ab80695cdded4dece2fb942cf1b534a",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "syswow64/d3d10.dll",
+          "size": 393321,
+          "sha256": "b31995607374df8c9b4e008a83eec2a46dfda9b928c5ffa272071008705ac204",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10_1.dll",
+          "size": 82176,
+          "sha256": "0c5e7e444313b6206b4288e2a33caff863057e6675be6f50f4d461271bb8b095",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10core.dll",
+          "size": 80326,
+          "sha256": "38a67014a14bd1b6e5e6740b4de790bbaf9597a40b69d508bd02add204ecb79f",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d11.dll",
+          "size": 808068,
+          "sha256": "f50841064c101fbe968d0f22901b06b6d4f598038b88c0f15ce8c9391ba7ef0e",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d8.dll",
+          "size": 289456,
+          "sha256": "bdb393a43f43dafde7fcbd66378814e16efc8c9ef936eb6ba20061ad0efa0cfc",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d9.dll",
+          "size": 366015,
+          "sha256": "dfa6b66e9eb8c6b5a58188899c469eef5cb28a9185cd41a6706b6421513c3f94",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/ddraw.dll",
+          "size": 896513,
+          "sha256": "2373bc5d71b5e818edf52ad18a8d50113eded15375d3351406c02dae30aa55ef",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/dxgi.dll",
+          "size": 488903,
+          "sha256": "a15ae58d82f92e3f7b2a56ccf494d2e9820e570665eabe450fedfcdfad3bf1f2",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/wined3d.dll",
+          "size": 3256113,
+          "sha256": "3bb76795be17ed363cd644c0216e3928045732fe982684afb6b5e5ee047bb1ce",
+          "format": "PE",
+          "machine": "0x14c"
+        }
+      ],
+      "d3d12Files": [],
+      "d3d12SelectionSupported": false
+    },
+    {
+      "name": "wined3d-7.8.7z",
+      "size": 2474798,
+      "sha256": "c1b0819be33c1b69837154a3bceb73e9ae7d22848cd1fedc36229588312ac6b6",
+      "source": {
+        "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wined3d-v1/wined3d.tar.xz",
+        "parentArchiveMember": "glibc/opt/libs/d3d/wined3d-7.8.7z",
+        "parentArchiveSha256": "5f02f7fc7255cac90c315e0932fb97188e2c598c6d8335310897c54a0f9ea981",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-7.8.7z",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "wined3d",
+      "abi": "windows-pe-x86-and-x86_64",
+      "role": "direct3d-opengl-wrapper",
+      "sourceVersion": "7.8",
+      "candidateBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "runtimeCompatibility": "requires-Wine-OpenGL-bridge-and-per-version-validation",
+      "binaries": [
+        {
+          "path": "system32/d3d10.dll",
+          "size": 354728,
+          "sha256": "bfe05897f0f61f6fc3223fb79894e99ad76930c1d564c769ea81adb793678142",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10_1.dll",
+          "size": 87133,
+          "sha256": "5a8f85bcbb7bda87d9a0e517b55f4b7c290183c58ba51de019f78c531a760a34",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10core.dll",
+          "size": 85177,
+          "sha256": "12e2fe73f12a681ba28bcdd2b5387faa75155278e0bccbf226bb29215fc7db8b",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d11.dll",
+          "size": 649580,
+          "sha256": "54a7a5534bd5e8093edf1d575f65213512560dc228b25a99b3baf955f3ba1ce2",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d12.dll",
+          "size": 217835,
+          "sha256": "1fba6bc9ccc6301d8772905d199865021c324b9bc61b054398d93e17d652088c",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d8.dll",
+          "size": 256737,
+          "sha256": "b88c11b55582f1c88a6b9cc6c5098f5e0b4056d147a120b5634e6c9d7ed24084",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d9.dll",
+          "size": 317046,
+          "sha256": "a6793d046e0ae20d59fb009c770956d1ac7abde495024c708d1239b223043a89",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/ddraw.dll",
+          "size": 710069,
+          "sha256": "50aed1a4a06252250e43b715d9e4d898ddade9e662eef2382dcf6091a7dedf46",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/dxgi.dll",
+          "size": 392922,
+          "sha256": "7cd6f8d42be51ac7fd65bde72c94843de5196c065d29c2469ebbbc2966e0d30f",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/wined3d.dll",
+          "size": 2969962,
+          "sha256": "ff7ff4cd6be7a00715a6defdb1a20ffa40171e5a969f878299827b1db79eba56",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "syswow64/d3d10.dll",
+          "size": 343827,
+          "sha256": "d2351961e842cb61754aab2820fad8385f8c238af48a8a6c94326354b7d6cb5f",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10_1.dll",
+          "size": 87429,
+          "sha256": "11617eac4a69b8ee78724120ee03d6caaf3cff48f353bfa7d30fa3bae2e123a2",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10core.dll",
+          "size": 85387,
+          "sha256": "7693c8c5ba8414cb7296583999d1614b269130c210ef5404f5210da38ad14a8f",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d11.dll",
+          "size": 650067,
+          "sha256": "eb96bc9dd19a89abd9fd3f648f159cd831bea57693963ed2d8663368b03cc935",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d12.dll",
+          "size": 211050,
+          "sha256": "836cdc19e4a7c3cfee7804a7341e101038f962cf6bfe9a10771bfe450941bf48",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d8.dll",
+          "size": 248767,
+          "sha256": "f6bbe92d33acdbdfcac07590c6e19cca5faed49e4fb7cda8ded0787b0cf421bd",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d9.dll",
+          "size": 311337,
+          "sha256": "37ec6973ee95be7f791735e21467f5f97f04084dd400f7fcdea77589db2d6eff",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/ddraw.dll",
+          "size": 708695,
+          "sha256": "848ffcbdc935cc89094c69d38c827baada9fd271073e5812b95edd342783f9d1",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/dxgi.dll",
+          "size": 684483,
+          "sha256": "32ed31b33130ce8ee38f3044419dd3ec6c4f50bb2c5b8a5e2a9dca45fc4e9837",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/wined3d.dll",
+          "size": 2953338,
+          "sha256": "854b627e4e9a9ac618f7423248331fc67cc264add97c1e4de7ac996b2d2e65b8",
+          "format": "PE",
+          "machine": "0x14c"
+        }
+      ],
+      "d3d12Files": [
+        "system32/d3d12.dll",
+        "syswow64/d3d12.dll"
+      ],
+      "d3d12SelectionSupported": false
+    },
+    {
+      "name": "wined3d-7.8.tzst",
+      "size": 2985074,
+      "sha256": "7cef3d0d1c348a2b63fa4be8013d8905ddbe9e098528eda2a82e7c5811b5fbc7",
+      "source": {
+        "name": "wined3d-7.8.tzst",
+        "url": "https://raw.githubusercontent.com/brunodev85/winlator/21fb449e9792825dfbaa220c307c0da7f18d074d/installable_components/wined3d/wined3d-7.8.tzst",
+        "size": 2985074,
+        "sha256": "7cef3d0d1c348a2b63fa4be8013d8905ddbe9e098528eda2a82e7c5811b5fbc7",
+        "sourceDigest": "5f4428677463f233eed4c30655cedc7e550dfc5c",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-7.8.tzst",
+      "status": "excluded-duplicate-dll-content",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "wined3d",
+      "abi": "windows-pe-x86-and-x86_64",
+      "role": "direct3d-opengl-wrapper",
+      "sourceVersion": "7.8",
+      "candidateBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "runtimeCompatibility": "requires-Wine-OpenGL-bridge-and-per-version-validation",
+      "binaries": [
+        {
+          "path": "system32/d3d10.dll",
+          "size": 354728,
+          "sha256": "bfe05897f0f61f6fc3223fb79894e99ad76930c1d564c769ea81adb793678142",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10_1.dll",
+          "size": 87133,
+          "sha256": "5a8f85bcbb7bda87d9a0e517b55f4b7c290183c58ba51de019f78c531a760a34",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10core.dll",
+          "size": 85177,
+          "sha256": "12e2fe73f12a681ba28bcdd2b5387faa75155278e0bccbf226bb29215fc7db8b",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d11.dll",
+          "size": 649580,
+          "sha256": "54a7a5534bd5e8093edf1d575f65213512560dc228b25a99b3baf955f3ba1ce2",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d12.dll",
+          "size": 217835,
+          "sha256": "1fba6bc9ccc6301d8772905d199865021c324b9bc61b054398d93e17d652088c",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d8.dll",
+          "size": 256737,
+          "sha256": "b88c11b55582f1c88a6b9cc6c5098f5e0b4056d147a120b5634e6c9d7ed24084",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d9.dll",
+          "size": 317046,
+          "sha256": "a6793d046e0ae20d59fb009c770956d1ac7abde495024c708d1239b223043a89",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/ddraw.dll",
+          "size": 710069,
+          "sha256": "50aed1a4a06252250e43b715d9e4d898ddade9e662eef2382dcf6091a7dedf46",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/dxgi.dll",
+          "size": 392922,
+          "sha256": "7cd6f8d42be51ac7fd65bde72c94843de5196c065d29c2469ebbbc2966e0d30f",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/wined3d.dll",
+          "size": 2969962,
+          "sha256": "ff7ff4cd6be7a00715a6defdb1a20ffa40171e5a969f878299827b1db79eba56",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "syswow64/d3d10.dll",
+          "size": 343827,
+          "sha256": "d2351961e842cb61754aab2820fad8385f8c238af48a8a6c94326354b7d6cb5f",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10_1.dll",
+          "size": 87429,
+          "sha256": "11617eac4a69b8ee78724120ee03d6caaf3cff48f353bfa7d30fa3bae2e123a2",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10core.dll",
+          "size": 85387,
+          "sha256": "7693c8c5ba8414cb7296583999d1614b269130c210ef5404f5210da38ad14a8f",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d11.dll",
+          "size": 650067,
+          "sha256": "eb96bc9dd19a89abd9fd3f648f159cd831bea57693963ed2d8663368b03cc935",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d12.dll",
+          "size": 211050,
+          "sha256": "836cdc19e4a7c3cfee7804a7341e101038f962cf6bfe9a10771bfe450941bf48",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d8.dll",
+          "size": 248767,
+          "sha256": "f6bbe92d33acdbdfcac07590c6e19cca5faed49e4fb7cda8ded0787b0cf421bd",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d9.dll",
+          "size": 311337,
+          "sha256": "37ec6973ee95be7f791735e21467f5f97f04084dd400f7fcdea77589db2d6eff",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/ddraw.dll",
+          "size": 708695,
+          "sha256": "848ffcbdc935cc89094c69d38c827baada9fd271073e5812b95edd342783f9d1",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/dxgi.dll",
+          "size": 684483,
+          "sha256": "32ed31b33130ce8ee38f3044419dd3ec6c4f50bb2c5b8a5e2a9dca45fc4e9837",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/wined3d.dll",
+          "size": 2953338,
+          "sha256": "854b627e4e9a9ac618f7423248331fc67cc264add97c1e4de7ac996b2d2e65b8",
+          "format": "PE",
+          "machine": "0x14c"
+        }
+      ],
+      "d3d12Files": [
+        "system32/d3d12.dll",
+        "syswow64/d3d12.dll"
+      ],
+      "d3d12SelectionSupported": false,
+      "duplicateOf": "wined3d-7.8.7z"
+    },
+    {
+      "name": "wined3d-8.0.2.7z",
+      "size": 2399353,
+      "sha256": "a8add74423d92b56ab0242c83150435be75b79a9f75846c097a36636a233df6b",
+      "source": {
+        "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wined3d-v1/wined3d.tar.xz",
+        "parentArchiveMember": "glibc/opt/libs/d3d/wined3d-8.0.2.7z",
+        "parentArchiveSha256": "5f02f7fc7255cac90c315e0932fb97188e2c598c6d8335310897c54a0f9ea981",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-8.0.2.7z",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "wined3d",
+      "abi": "windows-pe-x86-and-x86_64",
+      "role": "direct3d-opengl-wrapper",
+      "sourceVersion": "8.0.2",
+      "candidateBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "runtimeCompatibility": "requires-Wine-OpenGL-bridge-and-per-version-validation",
+      "binaries": [
+        {
+          "path": "system32/d3d10.dll",
+          "size": 326060,
+          "sha256": "e8de04c4b893abd035e41e6331cafe6c238ffe556e234a8bbd03c626f76234b4",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10_1.dll",
+          "size": 89057,
+          "sha256": "b0c812a13ecdddf39fd8028af5fc1038bed46e4b0fd6d8ef9ffe6ba5d597c763",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10core.dll",
+          "size": 84871,
+          "sha256": "2aff3a767dcbb04be464012a542968d3c881d6f0e0cfe328afc5596cb1cdc980",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d11.dll",
+          "size": 738259,
+          "sha256": "797eaf86bfff444b4ba2e3ad16dea51b7c99fbed15b364014f8184fd4203c92e",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d8.dll",
+          "size": 272844,
+          "sha256": "8fa6c1a0a2b931ca34bd4301f81cc3a340272c2c8c159e1c4a03411eb971685a",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d9.dll",
+          "size": 342679,
+          "sha256": "ea6598300300326b4eb124171ae0107a008675343c2e4fb2002e40facf0c7428",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/ddraw.dll",
+          "size": 789763,
+          "sha256": "d5b6df9c49d635116d04eeb3492401a30b2c21f670fb550e555110fb8c6b63fe",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/dxgi.dll",
+          "size": 484119,
+          "sha256": "a468f9ba42cb51ca0c500f334b59c4333f53d8b0e3d23ca1dd16fbee65e8a1b3",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/wined3d.dll",
+          "size": 2829874,
+          "sha256": "3f3c90de4a44f5b286c8e25147738f3e8274a99055e309ecb334b708c88d5387",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "syswow64/d3d10.dll",
+          "size": 355556,
+          "sha256": "3f151491bf955b431c90d9c276fc8c9c01300f6b854320ed1c016a92b5173783",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10_1.dll",
+          "size": 84216,
+          "sha256": "9d91e5a115ede4ed4094beb914627d555908fe308c61b44704cfd2fd26c8eeeb",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10core.dll",
+          "size": 80393,
+          "sha256": "5427cc503adc336a8312c7756a9acd1f3e42f12baa5cef1ff2741e25588e3eba",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d11.dll",
+          "size": 771331,
+          "sha256": "63f807258f1eef35e88e4becb59c9725c36ba25039cbafa2157fc8e950530c71",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d8.dll",
+          "size": 283760,
+          "sha256": "041b48fd7831c529874479174e81a181a1313031b69e9e010a3e76806ac319de",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d9.dll",
+          "size": 353025,
+          "sha256": "73c26ca91c598b8fa441e99e3d1fb4dc5e52adc8708c516e21c95fefd4cf88f6",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/ddraw.dll",
+          "size": 828854,
+          "sha256": "5f7be32248d79639fb804de20a70e46b517385950ff323feba105d20121f467f",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/dxgi.dll",
+          "size": 489302,
+          "sha256": "828fbfcd3622dc95e7d548da3b1e6de6813771a29a907d880d2ad95a14b42143",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/wined3d.dll",
+          "size": 2993754,
+          "sha256": "7211ce1f3611604230240ba6d5027873f9ed0cf81c8d5a4d31addef138513c74",
+          "format": "PE",
+          "machine": "0x14c"
+        }
+      ],
+      "d3d12Files": [],
+      "d3d12SelectionSupported": false
+    },
+    {
+      "name": "wined3d-8.20.7z",
+      "size": 2623392,
+      "sha256": "8dcdd8f8d9074638443a861c7acc9295c798e1dde4c482867a45f97027dd981b",
+      "source": {
+        "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wined3d-v1/wined3d.tar.xz",
+        "parentArchiveMember": "glibc/opt/libs/d3d/wined3d-8.20.7z",
+        "parentArchiveSha256": "5f02f7fc7255cac90c315e0932fb97188e2c598c6d8335310897c54a0f9ea981",
+        "sourceDigestVerified": true
+      },
+      "targetUrl": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-8.20.7z",
+      "status": "prepared",
+      "appIntegration": "requires-adapter",
+      "deviceValidation": "not-run",
+      "family": "wined3d",
+      "abi": "windows-pe-x86-and-x86_64",
+      "role": "direct3d-opengl-wrapper",
+      "sourceVersion": "8.20",
+      "candidateBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "runtimeCompatibility": "requires-Wine-OpenGL-bridge-and-per-version-validation",
+      "binaries": [
+        {
+          "path": "system32/d3d10.dll",
+          "size": 373308,
+          "sha256": "2d98712738bc10b354000576d737179c32f57e0464f2fe8a2fb09e898f9822dd",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10_1.dll",
+          "size": 86575,
+          "sha256": "a7fd07c86eee90404eed092c3a302bfbb125db240cd4ca93cefbe2a9cb31aa8d",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d10core.dll",
+          "size": 76269,
+          "sha256": "6cb59a08f92f377f22b2aac21a8e1eb83fc64da057f2a60f7eefa3beb929738b",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d11.dll",
+          "size": 687014,
+          "sha256": "b1d5eedb794df3ca894075fdbdda1033f92a0cde147847c1c1463a56ebdfd683",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d8.dll",
+          "size": 285077,
+          "sha256": "047d161e82d9788bbfff99735df90faa613ab642e23b55e50c088554bbc3f386",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/d3d9.dll",
+          "size": 347527,
+          "sha256": "986d7578b727e2513a84a1a3a33111f7a93fb418ff1253e221a4fe78c55ea4e9",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/ddraw.dll",
+          "size": 778784,
+          "sha256": "1d3a885c50f762c91c019781dd8cae762cba1c1155771b49bfc9c01fd395c79d",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/dxgi.dll",
+          "size": 416354,
+          "sha256": "ee87879e8ea0f9385be8594c033bfcee035266d7710fe52efec11f60912e6d4e",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "system32/wined3d.dll",
+          "size": 3227889,
+          "sha256": "c4c9d7333f0bbb65f0f5db1a68d6b21f805bfc4c67e879ba3e3fb1875e25483b",
+          "format": "PE",
+          "machine": "0x8664"
+        },
+        {
+          "path": "syswow64/d3d10.dll",
+          "size": 389090,
+          "sha256": "139538c7c6775515d85988646cda31dd5e1c31eb4ddce900f1cd3a191be1f679",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10_1.dll",
+          "size": 77660,
+          "sha256": "6bcf7d9093f5b2b61fdc3f15b7cc79f6b3164f2619510dd04a3b156c36460bd1",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d10core.dll",
+          "size": 71814,
+          "sha256": "7993801a4905296b6e5943f36b1e6a476c471cfe7629f54146c742b8a0fe0d70",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d11.dll",
+          "size": 715646,
+          "sha256": "de6e1f850711f770223d5b1a84e04b5f6d5a4027eb0d8926cd6828508f9dc424",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d8.dll",
+          "size": 283542,
+          "sha256": "0614cf71bbcff34fd8e178304f4ec61998dbf52e360a2b9a8d1f35ae1c7fcc08",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/d3d9.dll",
+          "size": 357618,
+          "sha256": "18d14e0b915b5c40a17955d4f0906eb007fffeac3f53de30968cd082198b97e8",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/ddraw.dll",
+          "size": 808536,
+          "sha256": "4b7d349c3b66f60f05a4c685e1e454d1860bfc918feb8b88f0057e9d2a84ad5e",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/dxgi.dll",
+          "size": 425227,
+          "sha256": "f877b87d90b6616327b3b3f4b44929c1a179bb07a46fd40384625353819dd0f4",
+          "format": "PE",
+          "machine": "0x14c"
+        },
+        {
+          "path": "syswow64/wined3d.dll",
+          "size": 3365207,
+          "sha256": "2c97ddf354ff25a46e64ccc9b6e2ea937ca23399debf415338f619c9dd6ed183",
+          "format": "PE",
+          "machine": "0x14c"
+        }
+      ],
+      "d3d12Files": [],
+      "d3d12SelectionSupported": false
+    }
+  ]
+}

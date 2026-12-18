@@ -1,0 +1,133 @@
+{
+  "tag": "wine-opengl-resources-20261218-r1",
+  "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/wine-opengl-resources-20261218-r1",
+  "verifiedAt": "2026-12-18T12:44:52.803762+00:00",
+  "assets": [
+    {
+      "name": "virgl-23.1.9.tzst",
+      "size": 3481269,
+      "sha256": "614b1edc8e47c57b2cbb2d96f9c7ab5f5b1a89038de618a58b2faf9c64380e09",
+      "serverDigest": "sha256:614b1edc8e47c57b2cbb2d96f9c7ab5f5b1a89038de618a58b2faf9c64380e09",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virgl-23.1.9.tzst"
+    },
+    {
+      "name": "virgl-mesa-18.7z",
+      "size": 2617716,
+      "sha256": "d2b725ffb78d140213f1a6c6830692e4cc6b8c6c3e63eb7118ad40dccca171f0",
+      "serverDigest": "sha256:d2b725ffb78d140213f1a6c6830692e4cc6b8c6c3e63eb7118ad40dccca171f0",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virgl-mesa-18.7z"
+    },
+    {
+      "name": "virgl-mesa-19.7z",
+      "size": 2778834,
+      "sha256": "ae523c272a9b3a11563d6b8fe26f2c6c65c408aa865300eafe603378614448ea",
+      "serverDigest": "sha256:ae523c272a9b3a11563d6b8fe26f2c6c65c408aa865300eafe603378614448ea",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virgl-mesa-19.7z"
+    },
+    {
+      "name": "virgl-mesa-22.7z",
+      "size": 3124745,
+      "sha256": "1eb5f4e42eb4e0e5be9f6eebbe4a79a1c87b240bcbcfea30cd354c865bdc4be6",
+      "serverDigest": "sha256:1eb5f4e42eb4e0e5be9f6eebbe4a79a1c87b240bcbcfea30cd354c865bdc4be6",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virgl-mesa-22.7z"
+    },
+    {
+      "name": "virgl-mesa-24.7z",
+      "size": 2954291,
+      "sha256": "0a337e66d33dd6c3db1b8930a249c27038889da7f29c994f72da10378d643043",
+      "serverDigest": "sha256:0a337e66d33dd6c3db1b8930a249c27038889da7f29c994f72da10378d643043",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virgl-mesa-24.7z"
+    },
+    {
+      "name": "virglrenderer_1.1.0-latest_aarch64.deb",
+      "size": 568724,
+      "sha256": "f8331243e9ee5db9c47f5977e0b51a3bc8307bb8cd4f94bac0a682f6bf89e503",
+      "serverDigest": "sha256:f8331243e9ee5db9c47f5977e0b51a3bc8307bb8cd4f94bac0a682f6bf89e503",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virglrenderer_1.1.0-latest_aarch64.deb"
+    },
+    {
+      "name": "virglrenderer_1.1.1-latest_aarch64.deb",
+      "size": 584248,
+      "sha256": "46807fa5a12b06739662a8d53d809a11280eee0668a6a441c6b76ae3ecb198ab",
+      "serverDigest": "sha256:46807fa5a12b06739662a8d53d809a11280eee0668a6a441c6b76ae3ecb198ab",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/virglrenderer_1.1.1-latest_aarch64.deb"
+    },
+    {
+      "name": "wined3d-10.0.tzst",
+      "size": 3509091,
+      "sha256": "6b85af76c76ac11ca08fd96b4547eae3b4fbf11825a93f918fcd9b360b3bdb9e",
+      "serverDigest": "sha256:6b85af76c76ac11ca08fd96b4547eae3b4fbf11825a93f918fcd9b360b3bdb9e",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-10.0.tzst"
+    },
+    {
+      "name": "wined3d-4.13.7z",
+      "size": 1680416,
+      "sha256": "2e130ac675d4530f2a8a2fc26269198b5f8dbc4a80f865a118720e26693695f8",
+      "serverDigest": "sha256:2e130ac675d4530f2a8a2fc26269198b5f8dbc4a80f865a118720e26693695f8",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-4.13.7z"
+    },
+    {
+      "name": "wined3d-4.21.tzst",
+      "size": 2081266,
+      "sha256": "48f2479432faf7b92de35816e007cd5dc0592c4dd2a507872023b0925cf830f3",
+      "serverDigest": "sha256:48f2479432faf7b92de35816e007cd5dc0592c4dd2a507872023b0925cf830f3",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-4.21.tzst"
+    },
+    {
+      "name": "wined3d-7.2.7z",
+      "size": 1869507,
+      "sha256": "b364c3001ea188c441d88015e5edb334c0446bcc1367392263d620db1a129145",
+      "serverDigest": "sha256:b364c3001ea188c441d88015e5edb334c0446bcc1367392263d620db1a129145",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-7.2.7z"
+    },
+    {
+      "name": "wined3d-7.21.7z",
+      "size": 2583989,
+      "sha256": "2e7db7d2cc9ce6ea3d58d51a0446343a1d2c0393ff4a1078d7be18dc15c37c36",
+      "serverDigest": "sha256:2e7db7d2cc9ce6ea3d58d51a0446343a1d2c0393ff4a1078d7be18dc15c37c36",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-7.21.7z"
+    },
+    {
+      "name": "wined3d-7.8.7z",
+      "size": 2474798,
+      "sha256": "c1b0819be33c1b69837154a3bceb73e9ae7d22848cd1fedc36229588312ac6b6",
+      "serverDigest": "sha256:c1b0819be33c1b69837154a3bceb73e9ae7d22848cd1fedc36229588312ac6b6",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-7.8.7z"
+    },
+    {
+      "name": "wined3d-8.0.2.7z",
+      "size": 2399353,
+      "sha256": "a8add74423d92b56ab0242c83150435be75b79a9f75846c097a36636a233df6b",
+      "serverDigest": "sha256:a8add74423d92b56ab0242c83150435be75b79a9f75846c097a36636a233df6b",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-8.0.2.7z"
+    },
+    {
+      "name": "wined3d-8.20.7z",
+      "size": 2623392,
+      "sha256": "8dcdd8f8d9074638443a861c7acc9295c798e1dde4c482867a45f97027dd981b",
+      "serverDigest": "sha256:8dcdd8f8d9074638443a861c7acc9295c798e1dde4c482867a45f97027dd981b",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/wined3d-8.20.7z"
+    },
+    {
+      "name": "resources.json",
+      "size": 66914,
+      "sha256": "f9d9043acfa4abf699519ecc3b3990dc5c37663d923c42652746d70970c730ed",
+      "serverDigest": "sha256:f9d9043acfa4abf699519ecc3b3990dc5c37663d923c42652746d70970c730ed",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/resources.json"
+    },
+    {
+      "name": "SOURCE-NOTICE.md",
+      "size": 3196,
+      "sha256": "5f885518ad9df3161b255a87a6c81a93cc05e39e11cda927ba82256e472b6c0a",
+      "serverDigest": "sha256:5f885518ad9df3161b255a87a6c81a93cc05e39e11cda927ba82256e472b6c0a",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/SOURCE-NOTICE.md"
+    },
+    {
+      "name": "SHA256SUMS",
+      "size": 1449,
+      "sha256": "dc2f248dadc8c531bf2b0401770f80965a0f674ed3a1eb3f0b4a0ad91b21e6bf",
+      "serverDigest": "sha256:dc2f248dadc8c531bf2b0401770f80965a0f674ed3a1eb3f0b4a0ad91b21e6bf",
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-opengl-resources-20261218-r1/SHA256SUMS"
+    }
+  ]
+}
