@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T09:56:06.706102Z",
+  "generatedAt": "2026-12-22T17:55:14.473497Z",
   "packages": [
     {
       "id": "glibc_box64_0.2.8",
@@ -1360,6 +1360,27 @@
       "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/upstream-dxvk-gplasync-v2.1-4/dxvk-gplasync-v2.1-4.tar.gz",
       "size": 8717976,
       "sha256": "85c547af3f1330ac1d3f9f92e1fac74fc3143a6b19fe441f77b687237171b844"
+    },
+    {
+      "id": "mesa-zink-27.0.0-devel-20261129-r1",
+      "category": "runtime",
+      "type": "gpu_driver",
+      "displayName": "Zink 27.0.0-devel",
+      "versionName": "27.0.0-devel (20261129-r1)",
+      "summary": "ARM64 GLIBC OpenGL over the selected Turnip Vulkan driver; private GLX/EGL/GLVND libraries, minimum GLIBC 2.38.",
+      "framework": "Mesa Zink / GLIBC / Ubuntu PRoot",
+      "base": false,
+      "recommended": false,
+      "hidden": false,
+      "profileValue": "mesa-zink-27.0.0-devel-20261129-r1",
+      "runtimeBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "version": 1,
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-zink-20261222-r1/mesa-zink-27.0.0-devel-20261129-r1.tar.xz",
+      "size": 5903020,
+      "sha256": "553643c35e6e6686a18c62024bce5238a6226d24b01a175687265e96cbc70014"
     }
   ]
 }
