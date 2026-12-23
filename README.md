@@ -55,3 +55,11 @@ The current Hyprland runtime remains r7; the r8 theme release depends on it.
 Deletion identities, digests and preservation checks are recorded in
 `repository/deleted-obsolete-component-assets-20261113.json`.
 Historical SHA256SUMS and release evidence describe their original publications and may list removed binaries.
+
+## Wine Vortek r1
+
+[`wine-vortek-20261223-r1`](https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/wine-vortek-20261223-r1) provides an ARM64 GLIBC client for the App's matching built-in Vortek broker. It uses Android system Vulkan and supports glibc Wine, ordinary PRoot Wine and ARM64 Hangover without adding an external Box64 to Hangover. Minimum GLIBC: 2.34. It requires an APK with the matching broker integration; OpenGL/WineD3D and external Xlorie are unsupported.
+
+The release includes the corresponding source, patches, build recipe, LGPL-2.1 license, provenance and checksums. Binary and source anonymous downloads were verified before catalog publication; see [`repository/wine-vortek/20261223-r1.json`](repository/wine-vortek/20261223-r1.json). Two independent builds produced the same binary archive.
+
+Xiaomi 11 / Adreno 660 rendered isolated Vulkan and DXVK 1.10.3 samples. Modern DXVK requirements exceed this device's system-driver capabilities (including shaderInt64 or VK_EXT_robustness2); no automatic downgrade is performed. Ordinary PRoot 64-bit samples rendered but exited 137, also reproduced with the Turnip control. Actual user games and the newly installed APK flow remain unverified.
