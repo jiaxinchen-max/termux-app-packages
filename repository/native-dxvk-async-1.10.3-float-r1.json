@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "componentId": "native-dxvk-async-1.10.3",
+  "catalogVersion": 2,
+  "publication": {
+    "status": "Published_AnonymousFullDownloadVerified",
+    "releaseId": 440060788,
+    "assetId": 929409441,
+    "release": "https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/native-graphics-components",
+    "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/native-graphics-components/native-dxvk-async-1.10.3.tar.xz",
+    "filename": "native-dxvk-async-1.10.3.tar.xz",
+    "bytes": 2936128,
+    "sha256": "c9cd5f69e6f074dce3f1897b1ad2bdcbe8266b3f62d22050f993273478213b4b",
+    "httpStatus": 200,
+    "contentType": "application/octet-stream",
+    "inPlaceReplacement": true,
+    "apiDigestVerified": true,
+    "scope": "glibc Wine10/Vortek verified; PRoot, Hangover and Mali not verified"
+  },
+  "sources": {
+    "schemaVersion": 1,
+    "dxvk_commit": "e4fd5e9e8d335e8a2c0814829207cbd421f7e40e",
+    "upstream_version": "1.10.3",
+    "async_commit": "80435d945a2a03cc5a5bd773be63a5a351182a4f",
+    "float_fix_commit": "e9a0fec5b3f03c460a8945a6599c99374d6ea614",
+    "source": {
+      "url": "https://codeload.github.com/doitsujin/dxvk/tar.gz/e4fd5e9e8d335e8a2c0814829207cbd421f7e40e",
+      "sha256": "c39ba4750a68b6e70c00d5306740b15112f3326779f5727f1e688284c5e55031"
+    },
+    "patches": [
+      {
+        "file": "patches/0001-dxvk-async-af418dc.patch",
+        "source_url": "https://raw.githubusercontent.com/Sporif/dxvk-async/80435d945a2a03cc5a5bd773be63a5a351182a4f/dxvk-async-af418dc.patch",
+        "sha256": "656ecf6cbe94ec5a4a6a795b23d5bec46675f6204642a940a6a864f828a4e851",
+        "upstream_sha256": "14e9011b9aa40fe3dcc7a248735eec717a525aa2866e2bba5fd6fa5662c3dec0",
+        "adaptation": "Context only: DxvkPipelineManager::m_device is non-const on 1.10.3; added/removed code unchanged."
+      },
+      {
+        "file": "patches/0000-mingw-stateblock-uuid.patch",
+        "source": "Local build-only compile detection for ID3D10StateBlock UUID already defined by current MinGW headers; same in control/fixed.",
+        "sha256": "cdfa55920e8e61c85732ea77fbeab71d89c5b9697f67bfa20a3159ef10e2dd26"
+      },
+      {
+        "file": "patches/0002-dxso-clamp-exp.patch",
+        "source_url": "https://github.com/doitsujin/dxvk/commit/e9a0fec5b3f03c460a8945a6599c99374d6ea614.patch",
+        "sha256": "7ec2cd89f8f91d02a9716e7e11531894016ac4b148c8ced83131b5edebfdf3bd"
+      }
+    ]
+  },
+  "recipeRepository": "https://github.com/jiaxinchen-max/termux-app/tree/master-x11-submodule-tmp/tools/dxvk",
+  "packaging": {
+    "outer": "glibc/opt/libs/d3d/dxvk-async-1.10.3.7z",
+    "inner": [
+      "system32",
+      "syswow64"
+    ],
+    "originalFileNamePreserved": true,
+    "innerChecksumsVerified": 15,
+    "productionNativeUnpackAndCopyActivations": 2,
+    "installedDllHashes": {
+      "system32/d3d10.dll": "510ba1a5de94c35b52107db4fd543ccd7fe35bda8575f33d75a0cedd825bebb1",
+      "system32/d3d10_1.dll": "d2d73b99dd9948aa2a5167924be7a4523abed60a6a4e8af55ccf667a3395211d",
+      "system32/d3d10core.dll": "072090da03bd64201de8e8a5d18819e6cafe55abbe1ce3da413b4bbd69370fdc",
+      "system32/d3d11.dll": "3c19daa04214a7b79650f732ffd3c726a6579ddeac3fbea97360406fd01b6950",
+      "system32/d3d9.dll": "de6659c853cce60978a3e067b8456692780412b3f7527e536fe18fe8c51e152d",
+      "system32/dxgi.dll": "41708444cf888ae8d3414ed059e4a5d7bd90a14656f69de78c87ba01f3dc7710",
+      "syswow64/d3d10.dll": "dfa9209dc8d693ea240ee8899efcfd75bbd6cfe600703dfd6d2cd0586f008680",
+      "syswow64/d3d10_1.dll": "13684b26c387bcabb0846e368f87dbf5a675b07be0acaa6b75d14c80e2f7608d",
+      "syswow64/d3d10core.dll": "c72ecd471bc94bb693c16b534331d214fea7f6e72a6d7388d977512254bb9771",
+      "syswow64/d3d11.dll": "c4a7ef9b40a35125edc1f3bc22d4598e244eff531a4a3ad566632b01be50b37c",
+      "syswow64/d3d9.dll": "52945367c8c966f152883851e5e0fcd450b1e4864c91b4dfbbecf1ff489f6e0c",
+      "syswow64/dxgi.dll": "a179461e3982fda99bcb72022775d73aeff419abfbf42ca6bd74d699198661fc"
+    }
+  },
+  "verification": {
+    "device": "Mi11 Adreno660 Android14",
+    "wine": "glibc Wine10",
+    "renderer": "Vortek r1",
+    "bothArchitectureGpuFloatProbes": "Passed",
+    "sameGuJian2SaveLoadedTwice": "Passed",
+    "otherEnvironments": "PRoot, ARM64 Hangover and Mali not verified"
+  }
+}

@@ -63,3 +63,19 @@ Historical SHA256SUMS and release evidence describe their original publications 
 The release includes the corresponding source, patches, build recipe, LGPL-2.1 license, provenance and checksums. Binary and source anonymous downloads were verified before catalog publication; see [`repository/wine-vortek/20261223-r1.json`](repository/wine-vortek/20261223-r1.json). Two independent builds produced the same binary archive.
 
 Xiaomi 11 / Adreno 660 rendered isolated Vulkan and DXVK 1.10.3 samples. Modern DXVK requirements exceed this device's system-driver capabilities (including shaderInt64 or VK_EXT_robustness2); no automatic downgrade is performed. Ordinary PRoot 64-bit samples rendered but exited 137, also reproduced with the Turnip control. Actual user games and the newly installed APK flow remain unverified.
+
+## DXVK 1.10.3 Async float fix (revision 2)
+
+The existing `native-dxvk-async-1.10.3.tar.xz` asset in
+[`native-graphics-components`](https://github.com/jiaxinchen-max/termux-app-packages/releases/tag/native-graphics-components)
+now contains complete PE32/PE64 DLLs with the upstream D3D9 Exp/ExpP overflow correction backported.
+The component ID, display name and asset filename are unchanged; catalog revision is 2.
+Package size: 2,936,128 bytes. SHA-256:
+`c9cd5f69e6f074dce3f1897b1ad2bdcbe8266b3f62d22050f993273478213b4b`.
+
+Built from DXVK `e4fd5e9e8d335e8a2c0814829207cbd421f7e40e` with pinned Sporif Async,
+and float fix `e9a0fec5b3f03c460a8945a6599c99374d6ea614`. The outer tar preserves `glibc/opt/libs/d3d/dxvk-async-1.10.3.7z`; the inner archive contains `system32/syswow64`. The archive includes licenses,
+source provenance, toolchain versions and per-file checksums. Both architecture GPU probes
+and two actual GuJian2 save loads passed on Mi11 with glibc Wine10 and Vortek r1;
+PRoot, ARM64 Hangover and Mali are not verified for this replacement.
+Source/build recipe is in the App repository under `tools/dxvk/`.
