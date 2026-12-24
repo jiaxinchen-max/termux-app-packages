@@ -79,3 +79,26 @@ source provenance, toolchain versions and per-file checksums. Both architecture 
 and two actual GuJian2 save loads passed on Mi11 with glibc Wine10 and Vortek r1;
 PRoot, ARM64 Hangover and Mali are not verified for this replacement.
 Source/build recipe is in the App repository under `tools/dxvk/`.
+
+## dxvk_verteck_1.10.3 shared float fix
+
+`dxvk_verteck_1.10.3` is an additional selectable component for glibc Wine,
+ordinary PRoot Wine and ARM64 Hangover (Windows x86/x64 translation).
+Its ID is `shared-dxvk-verteck-1.10.3`. The existing `dxvk_1.10.3`
+(`rootfs_dxvk_1.10.3`) remains the unpatched upstream release; its asset,
+version and catalog metadata are unchanged. The existing glibc Async asset is
+also preserved.
+
+The new asset [dxvk_verteck_1.10.3.tar.gz](https://github.com/jiaxinchen-max/termux-app-packages/releases/download/native-graphics-components/dxvk_verteck_1.10.3.tar.gz)
+contains the same verified Async + D3D9 Exp/ExpP float-fix DLLs as the revision 2
+native package above, repackaged with `x32`/`x64`, licenses, provenance and
+per-file checksums. It contains Windows DLLs, not Linux GPU drivers.
+Size: 8,708,144 bytes. SHA-256:
+`2393d31e8f795264a7cfb38adab16da9feb1a67dbb494182657d57970fbea79d`.
+
+Two repackaging runs produced identical bytes. Real glibc prefix-copy scripts
+and production PRoot/Hangover PE validators passed; the anonymous published
+download was verified in full. Game rendering on other devices, PRoot,
+Hangover and Mali remains unverified. No automatic component selection or
+profile migration is added. Repackaging recipe: `tools/dxvk/package-shared.py`
+in the App repository.
