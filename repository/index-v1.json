@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T16:19:00Z",
+  "generatedAt": "2026-12-29T02:37:28Z",
   "packages": [
     {
       "id": "glibc_box64_0.2.8",
@@ -1324,27 +1324,6 @@
       "sha256": "553643c35e6e6686a18c62024bce5238a6226d24b01a175687265e96cbc70014"
     },
     {
-      "id": "shared-vortek-client-r2",
-      "category": "runtime",
-      "type": "gpu_driver",
-      "displayName": "Vortek r2",
-      "versionName": "b1730c5 / Termux r2",
-      "summary": "ARM64 GLIBC Vortek client, loader interface 5; Android system Vulkan with the dedicated Zink 24.1.7 client. Requires a Vulkan D3D wrapper.",
-      "framework": "Vortek / Android system Vulkan / GLIBC / Ubuntu PRoot",
-      "base": false,
-      "recommended": false,
-      "hidden": false,
-      "profileValue": "shared-vortek-client-r2",
-      "runtimeBackends": [
-        "glibc_termux_box",
-        "rootfs_proot"
-      ],
-      "version": 1,
-      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-vortek-zink-20261228-r1/shared-vortek-client-r2.tar.xz",
-      "size": 128992,
-      "sha256": "64e7234a3b22cf191b320a7f47812b342af04349cbbf3461e25c92ea88156bf1"
-    },
-    {
       "id": "mesa-zink-vortek-24.1.7-20261228-r1",
       "category": "runtime",
       "type": "gpu_driver",
@@ -1364,6 +1343,27 @@
       "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-vortek-zink-20261228-r1/mesa-zink-vortek-24.1.7-20261228-r1.tar.xz",
       "size": 5517576,
       "sha256": "3aeada9761ca46c00d1172ffaaad60b09fdaf05ad26882c8e5c4ad3df24f4a1c"
+    },
+    {
+      "id": "shared-vortek-client-r3",
+      "category": "runtime",
+      "type": "gpu_driver",
+      "displayName": "Vortek r3",
+      "versionName": "b1730c5 / Termux r3",
+      "summary": "ARM64 GLIBC Vortek client with XCB WSI and loader interface 5; requires the matching XCB-capable App broker and dedicated Zink 24.1.7.",
+      "framework": "Vortek / Android system Vulkan / GLIBC / Ubuntu PRoot",
+      "base": false,
+      "recommended": false,
+      "hidden": false,
+      "profileValue": "shared-vortek-client-r3",
+      "runtimeBackends": [
+        "glibc_termux_box",
+        "rootfs_proot"
+      ],
+      "version": 1,
+      "url": "https://github.com/jiaxinchen-max/termux-app-packages/releases/download/wine-vortek-xcb-20261229-r1/shared-vortek-client-r3.tar.xz",
+      "size": 131168,
+      "sha256": "014afa5739d9e42d4aafa1d03a724a41ce61a32b11b31407d0ffd60373cc5b7b"
     }
   ]
 }
